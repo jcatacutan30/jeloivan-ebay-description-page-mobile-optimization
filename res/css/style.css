@@ -68,6 +68,9 @@ a:hover, a:active {
 }
 /* css change color for lisences */
 
+span.long-desc {
+	font-size: 12px;
+}
 
 table {
     border-collapse: collapse;
@@ -1228,6 +1231,15 @@ vertical-align: top;
 }
 
 }
+
+@media only screen and (min-width: 768px) and (max-width: 975px) {
+	
+span.long-desc {
+	font-size: 9px;
+}	
+	
+}
+
 
 @media only screen and (min-width: 481px) and (max-width: 767px){
 
