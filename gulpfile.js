@@ -4,7 +4,7 @@ var gulp = require('gulp'),
 gulp.task('default', function() {
    
     var countries = storeSettings.COUNTRIES;
-    countries.forEach(v, i, a){
+    countries.forEach(function(v, i, a){
         console.log(i + ": " + v);
-    }
+    });
 });
