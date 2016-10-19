@@ -1,0 +1,15 @@
+{
+  "name": "ebay_2017_description",
+  "version": "1.0.0",
+  "description": "New eBay description template that no longer contains active content and is now mobile friendly",
+  "main": "gulpfile.js",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "Jelo Ivan Mesina",
+  "license": "ISC",
+  "dependencies": {
+    "gulp": "^3.9.1",
+    "gulp-jade": "^1.1.0"
+  }
+}

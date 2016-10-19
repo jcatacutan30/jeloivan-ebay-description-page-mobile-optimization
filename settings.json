@@ -1,0 +1,27 @@
+{
+  "BASE_PATH": "//www.elcellonline.com/listingimages2/templates_ebay/csch/",
+  "STORE_CODE": "ecell",
+  "COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch", "hk", "sg", "my"],
+  "STOREFRONT": "E-Cell-Global",
+  "ACCOUNT_NAME": "e_cell",
+  "COUNTRY_DOMAINS": {
+    "uk": "ebay.co.uk",
+    "at": "ebay.at",
+    "befr": "befr.ebay.be",
+    "benl": "benl.ebay.be",
+    "nl": "ebay.nl",
+    "pl": "ebay.pl",
+    "ch": "ebay.ch",
+    "ph": "ebay.ph",
+    "sg": "ebay.sg",
+    "hk": "ebay.hk",
+    "de": "ebay.de",
+    "it": "ebay.it",
+    "fr": "ebay.fr",
+    "us": "ebay.com",
+    "au": "ebay.com.au",
+    "ca": "ebay.ca",
+    "es": "ebay.es",
+    "my": "ebay.my"
+  }
+}
