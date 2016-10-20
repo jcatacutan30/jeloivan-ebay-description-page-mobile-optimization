@@ -1,9 +1,12 @@
 {
-  "BASE_PATH": "//www.elcellonline.com/listingimages2/templates_ebay/csch/",
-  "STORE_CODE": "ecell",
-  "COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch", "hk", "sg", "my"],
   "STOREFRONT": "E-Cell-Global",
   "ACCOUNT_NAME": "e_cell",
+  "STORE_CODE": "ecell",
+  
+  "TEMPLATES_PATH": "//www.elcellonline.com/listingimages2/templates_ebay/",
+  "TEMPLATE_CODE": "GT",
+  
+  "COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
   "COUNTRY_DOMAINS": {
     "uk": "ebay.co.uk",
     "at": "ebay.at",
