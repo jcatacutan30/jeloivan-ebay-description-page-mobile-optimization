@@ -14,6 +14,8 @@ var paths = {
     buildDir: 'out'
 };
 
+var perCountryPlaceholder = '-R0s3-';
+
 gulp.task('default', function() {
     // Default Gulp task
 });
@@ -31,16 +33,16 @@ gulp.task('images', function() {
         var outPath = path.join(paths.buildDir, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, v, "images");
                 
         const filterR0s3 = filter([
-            '**/*',
-            '!**/images/*-R0s3-*',
-            '**/images/*R0s3-' + v + '.*'
+            'res/images/*',
+            '!res/images/*' + perCountryPlaceholder + '*',
+            'res/images/*' + perCountryPlaceholder + v + '.*'
         ]);
         
         gulp.src(paths.images + "/*")
             .pipe(sort(function (a, b) { return a.path.length - b.path.length; }))
             .pipe(filterR0s3)
             .pipe(rename(function(path){
-                path.basename = path.basename.replace('-R0s3-' + v, '');
+                path.basename = path.basename.replace(perCountryPlaceholder + v, '');
             }))
             .pipe(gulp.dest(outPath));
     });
