@@ -22,8 +22,31 @@ gulp.task('default', function() {
     // Default Gulp task
 });
 
-gulp.task('compile-all', ['images'], function() {
+gulp.task('compile-all', ['html', 'images'], function() {
     
+});
+
+gulp.task('html', function() {
+    
+    var countries = storeSettings.COUNTRIES;
+    countries.forEach(function(v, i, a){
+        
+        var outPath = path.join(buildDir, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, v);
+                
+        const filterR0s3 = filter([
+            resDir + '*.*',
+            '!' + resDir + '*' + perCountryPlaceholder + '*',
+            resDir + '*' + perCountryPlaceholder + v + '.*'
+        ]);
+        
+        gulp.src(resDir + "/*.*")
+            .pipe(sort(function (a, b) { return a.path.length - b.path.length; }))
+            .pipe(filterR0s3)
+            .pipe(rename(function(path){
+                path.basename = path.basename.replace(perCountryPlaceholder + v, '');
+            }))
+            .pipe(gulp.dest(outPath));
+    });
 });
 
 gulp.task('images', function() {
@@ -31,8 +54,7 @@ gulp.task('images', function() {
     var countries = storeSettings.COUNTRIES;
     countries.forEach(function(v, i, a){
         
-        console.log("Processing " + v.toUpperCase());
-        var outPath = path.join(buildDir, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, v, "images");
+        var outPath = path.join(buildDir, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, v, dirs.images);
                 
         const filterR0s3 = filter([
             resDir + dirs.images + '*',
