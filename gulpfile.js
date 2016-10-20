@@ -7,11 +7,13 @@ var gulp = require('gulp'),
     rename = require('gulp-rename'),
     storeSettings = require('./settings.json');
 
-var paths = {
-    js: 'res/js',
-    images: 'res/images',
-    embeds: 'res/object',
-    buildDir: 'out'
+var resDir = 'res/';
+var buildDir = 'out/';
+
+var dirs = {
+    js: 'js/',
+    images: 'img/',
+    embeds: 'object/'
 };
 
 var perCountryPlaceholder = '-R0s3-';
@@ -30,15 +32,15 @@ gulp.task('images', function() {
     countries.forEach(function(v, i, a){
         
         console.log("Processing " + v.toUpperCase());
-        var outPath = path.join(paths.buildDir, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, v, "images");
+        var outPath = path.join(buildDir, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, v, "images");
                 
         const filterR0s3 = filter([
-            'res/images/*',
-            '!res/images/*' + perCountryPlaceholder + '*',
-            'res/images/*' + perCountryPlaceholder + v + '.*'
+            resDir + dirs.images + '*',
+            '!' + resDir + dirs.images + '*' + perCountryPlaceholder + '*',
+            resDir + dirs.images + '*' + perCountryPlaceholder + v + '.*'
         ]);
         
-        gulp.src(paths.images + "/*")
+        gulp.src(resDir + dirs.images + "/*")
             .pipe(sort(function (a, b) { return a.path.length - b.path.length; }))
             .pipe(filterR0s3)
             .pipe(rename(function(path){
