@@ -2,9 +2,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
 <meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet" type="text/css">
-<link href="css/style_tab.css" rel="stylesheet">
-<link href="css/component.css" media="screen, projection" rel="stylesheet" type="text/css">
+<link href="{{templateURL}}css/style.css" rel="stylesheet" type="text/css">
+<link href="{{templateURL}}css/style_tab.css" rel="stylesheet">
+<link href="{{templateURL}}css/component.css" media="screen, projection" rel="stylesheet" type="text/css">
 	<div class="wrapper">
 		<div id="header">
 				<div id="top-header">
@@ -13,7 +13,7 @@
 						<img id="mobile-logo" src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/ecell-logo-de.png">
 					</div>
 					<div id="customer-support-container">
-					<img id="desktop-sup" src="http://www.elcellonline.com/ebaytemplatetest/img/customer-support-uk.jpg">
+					<img id="desktop-sup" src="{{templateURL}}/img/customer-support-uk.jpg">
 					<a href="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/customer-support-link-de.png"><img id="mobile-sup" src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/customer-support-phone-de.jpg"></a>
 					<a href="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/customer-support-link-de.png"><img id="mobile-sup2" src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/customer-support-icon.jpg"></a>
 						<div id="popup1" class="overlay1">
@@ -29,28 +29,28 @@
 				</div>
 				<div id="top-banner-container">
 					<div class="banner-container">
-					<a href="http://my.ebay.co.uk/ws/eBayISAPI.dll?AcceptSavedSeller&rt=nc&ssPageName=STRK%3AMEFS%3AADDSTR&sellerid=e_cell&guest=1"><img class="banner" src="{{url}}res/img/dealsbtn.png"></a>
+					<a href="http://my.ebay.co.uk/ws/eBayISAPI.dll?AcceptSavedSeller&rt=nc&ssPageName=STRK%3AMEFS%3AADDSTR&sellerid=e_cell&guest=1"><img class="banner" src="{{templateURL}}img/dealsbtn.png"></a>
 					</div>
 					<div class="banner-container">
-					<a href="http://www.ebay.co.uk/usr/e_cell?fol=df4ae29e17810a2db757a9cf812cc13294998714d7f73487c78afc55c8f02d61&pwid=e_cell&pageType=3984"><img class="banner" src="{{url}}res/img/followbtn.png"></a>
+					<a href="http://www.ebay.co.uk/usr/e_cell?fol=df4ae29e17810a2db757a9cf812cc13294998714d7f73487c78afc55c8f02d61&pwid=e_cell&pageType=3984"><img class="banner" src="{{templateURL}}img/followbtn.png"></a>
 					</div>
 					<div class="banner-container">
-					<a href="http://stores.ebay.co.uk/E-Cell-Global/Head-Case-Designs-Shop-/_i.html?_nkw=Create+Your+Own&submit=Search&_fsub=4723616010&_sid=103842470"><img class="banner" src="{{url}}res/img/customizebtn.png"></a>
+					<a href="http://stores.ebay.co.uk/E-Cell-Global/Head-Case-Designs-Shop-/_i.html?_nkw=Create+Your+Own&submit=Search&_fsub=4723616010&_sid=103842470"><img class="banner" src="{{templateURL}}img/customizebtn.png"></a>
 					</div>
 					<div class="banner-container">
-					<img  class="banner" src="{{url}}res/img/sellpoint-1.png">
+					<img  class="banner" src="{{templateURL}}img/sellpoint-1.png">
 					</div>
 					<div class="clearer"></div>
 				</div>
 				
 				<div id="brands">
-					<img id="brands-label" src="{{url}}res/img/b2b-bg.png">
+					<img id="brands-label" src="{{templateURL}}img/b2b-bg.png">
 					<h1>Our Brands</h1>
-					<object id="brands-scroller" data="http://www.elcellonline.com/ebaytemplates/_constants/object/brands.html"></object>
+					<object id="brands-scroller" data="{{templateConstants}}object/brands.html"></object>
 					<div class="clearer"></div>
 				</div>
 		<div id="main-banner-container">
-			<img src="{{url}}res/img/main-banner.jpg">
+			<img src="{{templateURL}}img/main-banner.jpg">
 		</div>
 		</div>
 	</div>
@@ -119,7 +119,7 @@
 			</div>
 			<div class="other-products-wrapper"
 					<div id="other-products-row2">
-						<object id="other-product-scroller" data="http://www.elcellonline.com/ebaytemplates/_constants/object/other-products.html"></object>				
+						<object id="other-product-scroller" data="{{templateConstants}}object/other-products.html"></object>				
 					</div>
 			</div>
 				</div>
@@ -169,10 +169,10 @@
 							</div>
 						</section>
 						<section id="content2" class="tab-content">
-							<object id="company-tab" data="http://www.elcellonline.com/ebaytemplates/_constants/object/company-tab-de.html"></object>
+							<object id="company-tab" data="{{templateConstants}}object/company-tab-de.html"></object>
 						</section>
 						<section id="content3" class="tab-content">
-							<object id="support-tab" data="http://www.elcellonline.com/ebaytemplates/_constants/object/support-tab-de.html"></object>
+							<object id="support-tab" data="{{templateConstants}}object/support-tab-de.html"></object>
 						</section>
 						<section id="content4" class="tab-content">
 							<div id="copyright-info">
@@ -186,7 +186,7 @@
 	</div>
 	<div class="wrapper">
 		<div id="footer">
-		<object id="other-product-scroller" data="http://www.elcellonline.com/ebaytemplates/_constants/object/footer.html"></object>
+		<object id="other-product-scroller" data="{{templateConstants}}object/footer.html"></object>
 		</div>
 	</div>
 </div>

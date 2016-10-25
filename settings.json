@@ -3,8 +3,8 @@
   "ACCOUNT_NAME": "e_cell",
   "STORE_CODE": "ecell",
   
-  "CONSTANTS_PATH": "www.elcellonline.com/ebay_templates/_constants/",
-  "TEMPLATES_PATH": "www.elcellonline.com/ebay_templates/",
+  "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
+  "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/",
   "TEMPLATE_CODE": "GT",
   
   "COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
