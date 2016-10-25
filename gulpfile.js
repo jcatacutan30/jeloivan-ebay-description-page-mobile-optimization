@@ -37,17 +37,18 @@ var getOutputPath = function (countryCode){
 var getHtmlBuildTemplate = function (countryCode) {
     
     var templateURI = urljoin(storeSettings.TEMPLATES_PATH, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, countryCode.toUpperCase())
+    var storeURI = 'http://stores.' + storeSettings.COUNTRY_DOMAINS[countryCode] + '/' + storeSettings.STOREFRONT + '/'
     
     if (isPreview){
         templateURI = '';
     }
     
     var buildTemplate = {
-        templateURL: templateURI,
-        templateConstants: storeSettings.CONSTANTS_PATH
+        'template-url': templateURI,
+        'store-url': storeURI,
+        'template-constants': storeSettings.CONSTANTS_PATH
     }
     
-    console.log (buildTemplate);
     return buildTemplate;
 }
 
