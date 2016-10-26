@@ -39,18 +39,27 @@ var getHtmlBuildTemplate = function (countryCode) {
     var templateURI = urljoin(storeSettings.TEMPLATES_PATH, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, countryCode.toUpperCase())
     var storeURI = 'http://stores.' + storeSettings.COUNTRY_DOMAINS[countryCode] + '/' + storeSettings.STOREFRONT + '/'
     
-    if (isPreview){
-        templateURI = '';
-    }
-    
     var buildTemplate = {
         'template-url': templateURI,
         'store-url': storeURI,
         'template-constants': storeSettings.CONSTANTS_PATH
     }
     
+    if (isPreview){
+        buildTemplate['template-url'] = '';
+        buildTemplate['product-image'] = storeSettings.SAMPLE.productImage;
+        buildTemplate['features-image'] = storeSettings.SAMPLE.featuresImage;
+        buildTemplate['description'] = storeSettings.SAMPLE.description;
+        buildTemplate['supplied'] = storeSettings.SAMPLE.supplied;
+        buildTemplate['features'] = storeSettings.SAMPLE.features;
+        buildTemplate['copyright'] = storeSettings.SAMPLE.copyright;
+        buildTemplate['free-shipping'] = storeSettings.SAMPLE.f;
+    }
+    
+    console.log(storeSettings.SAMPLE.description);
+    
     return buildTemplate;
-}
+};
 
 gulp.task('default', function() {
     // Default Gulp task

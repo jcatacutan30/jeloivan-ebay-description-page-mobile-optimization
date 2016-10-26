@@ -17,7 +17,9 @@
     "gulp-open": "^2.0.0",
     "gulp-print": "^2.0.1",
     "gulp-rename": "^1.2.2",
+    "gulp-unescape-html": "^1.0.2",
     "sort-stream2": "^1.0.0",
+    "through2": "^2.0.1",
     "url-join": "^1.1.0",
     "yargs": "^6.2.0"
   }
