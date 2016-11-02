@@ -69,7 +69,11 @@ a:hover, a:active {
 /* css change color for lisences */
 
 span.long-desc {
-	font-size: 12px;
+	font-size: 10px;
+}
+
+label.long-desc {
+	
 }
 
 table {
@@ -358,6 +362,10 @@ table {
     border-bottom: 1px solid #e3e3e3;
     border-left: 1px solid #e3e3e3;
     border-right: 1px solid #e3e3e3;
+}
+
+#detail-text-area .tab_container span {
+	text-transform: uppercase;	
 }
 
 #detail-text-area label img {
@@ -1232,7 +1240,15 @@ vertical-align: top;
 
 }
 
-@media only screen and (min-width: 768px) and (max-width: 975px) {
+@media only screen and (min-width: 769px) and (max-width: 880px) {
+	
+	span.long-desc {
+	font-size: 7px;
+}	
+}
+
+
+@media only screen and (min-width: 881px) and (max-width: 975px) {
 	
 span.long-desc {
 	font-size: 9px;
