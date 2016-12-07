@@ -42,7 +42,7 @@
 					</div>
 					<div class="clearer"></div>
 				</div>
-				
+
 				<div id="brands">
 					<img id="brands-label" src="{{url}}res/img/b2b-bg.png">
 					<h1>Our Brands</h1>
@@ -63,7 +63,7 @@
 					<div id="product-images">
 						<div class="tab_container1">
 							<input id="tab5" type="radio" name="tabs1" checked>
-							<input id="tab6" type="radio" name="tabs1">	
+							<input id="tab6" type="radio" name="tabs1">
 								<div id="thumbnail-images-area">
 									<div id="design-thumbnail">
 										<div class="sprite-designs-text"></div>
@@ -88,42 +88,42 @@
 								<div id="main-product-image">
 										<span id="main-image">
 											<img src="{{product-image}}">
-										</span>									
+										</span>
 								</div>
-							</section>		
+							</section>
 							<section id="content6" class="tab-content">
 								<div id="main-product-image2">
 										<span id="main-image2">
 											<img src="{{features-image}}">
-										</span>								
+										</span>
 								</div>
-							</section>		
-						</div>		
+							</section>
+						</div>
 					</div>
 					<div class="clearer"></div>
 				</div>
 				<div class="bottom-border"></div>
-		</div>	
+		</div>
 	</div>
 		<div id="other-products-content">
-				<div id="other-products-area-container">
-			<div class="wrapper">
-					<div id="other-products-area">
-					<h1>CHECK OUT OUR OTHER CASES</h1>
-						<div id="other-products-row1">
-							<a href="//stores.ebay.co.uk/E-Cell-Global/?_nkw=Hard+Case"><img src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/product-types/prod-hc.png"></a>
-							<img class="other-cases-image" src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/product-types/prod-text.png">
-							<a href="//stores.ebay.co.uk/E-Cell-Global/?_nkw=Silicone+Case"><img src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/product-types/prod-tp.png"></a>					
-						</div>
-				</div>
+			<div id="other-products-area-container">
+    			<div class="wrapper">
+    					<div id="other-products-area">
+    					<h1>CHECK OUT OUR OTHER CASES</h1>
+    						<div id="other-products-row1">
+    							<a href="//stores.ebay.co.uk/E-Cell-Global/?_nkw=Hard+Case"><img src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/product-types/prod-hc.png"></a>
+    							<img class="other-cases-image" src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/product-types/prod-text.png">
+    							<a href="//stores.ebay.co.uk/E-Cell-Global/?_nkw=Silicone+Case"><img src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/product-types/prod-tp.png"></a>
+    						</div>
+    				</div>
+    			</div>
+    			<div class="other-products-wrapper"
+    					<div id="other-products-row2">
+    						<object id="other-product-scroller" data="http://www.elcellonline.com/ebaytemplates/_constants/object/other-products.html"></object>
+    					</div>
+    			</div>
 			</div>
-			<div class="other-products-wrapper"
-					<div id="other-products-row2">
-						<object id="other-product-scroller" data="http://www.elcellonline.com/ebaytemplates/_constants/object/other-products.html"></object>				
-					</div>
-			</div>
-				</div>
-				<div class="bottom-border"></div>
+			<div class="bottom-border"></div>
 		</div>
 	<div class="wrapper">
 		<div id="content-tabs">
@@ -144,7 +144,7 @@
 						<section id="content1" class="tab-content">
 							<div id="description-info">
 								<div class="left">
-									{{description}}
+									{{>description}}
 									{{disclaimer}}
 								</div>
 								<div class="divider-border"></div>
@@ -152,13 +152,13 @@
 									<div class="desc-details">
 										<h3>Features</h3>
 										<ul>
-										{{features}}
+										{{>features}}
 										</ul>
 									</div>
 									<div class="divider-border"></div>
 									<div class="desc-details">
 										<h3>Supplied</h3>
-										{{supplied}}
+										{{>supplied}}
 									</div>
 									<div class="divider-border"></div>
 									<div class="desc-details">
