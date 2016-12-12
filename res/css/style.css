@@ -1513,18 +1513,6 @@ span.long-desc {
     margin-left: 0 !important;
 }		
 	
-#brands h1 {
-	display: block;
-    text-align: center;
-    font-size: 20px;
-    font-weight: bold;
-    font-style: italic;
-    font-family: "Source Sans Pro", sans-serif;
-    line-height: 43px;
-    text-transform: uppercase;
-    color: #cacaca;
-    background: #f7f7f7;
-}	
 
 #thumbnail-images-area .thumbnail-container {
 	z-index: 2 !important;
@@ -1543,6 +1531,22 @@ span.long-desc {
 
 }
 
+@media only screen and (min-width : 56px) and (max-width: 768px) {
+
+#brands h1 {
+	display: block;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 43px;
+    text-transform: uppercase;
+    color: #cacaca;
+    background: #f7f7f7;
+}			
+	
+}
 @media only screen and (min-device-width : 768px) and (max-device-width : 1024px) {
 
 .wrapper {
