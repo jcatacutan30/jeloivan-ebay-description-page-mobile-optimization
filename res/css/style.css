@@ -1256,6 +1256,22 @@ span.long-desc {
 	
 }
 
+@media only screen and (min-width: 481px) and (max-width: 1024px) {
+	
+#other-products-area h1 {
+	display: block;
+	text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 43px;
+    text-transform: uppercase;
+	color: #979797;
+	margin-bottom: 10px;	
+}	
+	
+}
 
 @media only screen and (min-width: 481px) and (max-width: 767px){
 
@@ -1422,18 +1438,7 @@ span.long-desc {
     position: relative;
 }
 
-#other-products-area h1 {
-	display: block;
-	text-align: center;
-    font-size: 20px;
-    font-weight: bold;
-    font-style: italic;
-    font-family: "Source Sans Pro", sans-serif;
-    line-height: 43px;
-    text-transform: uppercase;
-	color: #979797;
-	margin-bottom: 10px;	
-}
+
 
 #detail-text-area {
 	width: 100%;
@@ -1517,11 +1522,11 @@ span.long-desc {
 #thumbnail-images-area .thumbnail-container {
 	z-index: 2 !important;
 }
-/*	
+	
 #brands-scroller {
 	width: 100% !important;
 }
-*/
+
 #brands {
 	margin-bottom: 10px;
 }
@@ -1532,7 +1537,7 @@ span.long-desc {
 
 }
 
-@media only screen and (min-width : 56px) and (max-width: 768px) {
+@media only screen and (min-width : 56px) and (max-width: 1024px) {
 
 #brands h1 {
 	display: block;
@@ -1548,7 +1553,7 @@ span.long-desc {
 }			
 	
 }
-@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) {
+@media only screen and (min-width : 768px) and (max-width : 1024px) {
 
 .wrapper {
 	width: 100%;

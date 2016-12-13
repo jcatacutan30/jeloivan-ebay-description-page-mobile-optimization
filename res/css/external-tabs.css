@@ -307,11 +307,6 @@ table {
 	width: 100%;
 }
 
-#support-info .left, #support-info .single {
-	width: 100%;
-	border: none;
-	margin-bottom: 0px;
-}
 
 #company-info, #copyright-info {
 	padding: 0;
@@ -366,7 +361,7 @@ table {
 }
 
 
-@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) {
+@media only screen and (min-width : 768px) and (max-width : 1024px) {
 
 .wrapper {
 	width: 100%;
@@ -375,6 +370,7 @@ table {
 .other-products-wrapper {
 	width: 100%;
 }
+
 
 #support-info .left, #support-info .single {
 	width: 100%;

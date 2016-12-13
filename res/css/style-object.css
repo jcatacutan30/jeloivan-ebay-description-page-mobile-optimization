@@ -1197,35 +1197,6 @@ vertical-align: top;
 
 }
 
-@media only screen and (min-width: 481px) and (max-width: 1024px) {
-
-#cc-slider3 {
-	display: none;
-}
-
-#other-products-row1 {
-	display: none;
-}
-
-#cc-slider4 {
-	display: inline-block;
-}
-
-#other-products-area h1 {
-	display: block;
-	text-align: center;
-    font-size: 20px;
-    font-weight: bold;
-    font-style: italic;
-    font-family: "Source Sans Pro", sans-serif;
-    line-height: 43px;
-    text-transform: uppercase;
-	color: #979797;
-	margin-bottom: 10px;	
-}
-
-}
-
 @media only screen and (min-width: 481px) and (max-width: 767px){
 
 .wrapper {
@@ -1357,7 +1328,17 @@ vertical-align: top;
 	margin-bottom: 10px;
 }
 
+#cc-slider3 {
+	display: none;
+}
 
+#other-products-row1 {
+	display: none;
+}
+
+#cc-slider4 {
+	display: inline-block;
+}
 
 #other-products-area {
 	width: 100%;
@@ -1371,6 +1352,18 @@ vertical-align: top;
     margin-bottom: 60px !important;
 }
 
+#other-products-area h1 {
+	display: block;
+	text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 43px;
+    text-transform: uppercase;
+	color: #979797;
+	margin-bottom: 10px;	
+}
 
 #detail-text-area {
 	width: 100%;
@@ -1469,7 +1462,7 @@ vertical-align: top;
 
 }
 
-@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) {
+@media only screen and (min-width : 768px) and (max-width : 1024px) {
 
 .wrapper {
 	width: 100%;
