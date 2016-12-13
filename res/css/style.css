@@ -1517,10 +1517,11 @@ span.long-desc {
 #thumbnail-images-area .thumbnail-container {
 	z-index: 2 !important;
 }
-	
+/*	
 #brands-scroller {
 	width: 100% !important;
 }
+*/
 #brands {
 	margin-bottom: 10px;
 }
