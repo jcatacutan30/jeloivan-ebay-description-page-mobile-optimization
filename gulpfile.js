@@ -52,13 +52,13 @@ var getHtmlBuildTemplate = function (countryCode) {
             {name: 'features', tpl: storeSettings.SAMPLE.features},
             {name: 'supplied', tpl: storeSettings.SAMPLE.supplied},
             {name: 'free-shipping', tpl: storeSettings.SAMPLE.freeShipping},
-            {name: 'disclaimer', tpl: ''}
+            {name: 'disclaimer', tpl: ''},
+            {name: 'copyright', tpl: storeSettings.SAMPLE.copyright}
         ]
 
         buildTemplate['template-url'] = '';
         buildTemplate['product-image'] = storeSettings.SAMPLE.productImage;
         buildTemplate['features-image'] = storeSettings.SAMPLE.featuresImage;
-        buildTemplate['copyright'] = storeSettings.SAMPLE.copyright;
     }
 
     return buildTemplate;
