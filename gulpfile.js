@@ -40,30 +40,26 @@ var getHtmlBuildTemplate = function (countryCode) {
     var storeURI = 'http://stores.' + storeSettings.COUNTRY_DOMAINS[countryCode] + '/' + storeSettings.STOREFRONT + '/'
 
     var buildTemplate = {
-        partials:[
-            {name: 'description', tpl: ''},
-        ],
         'template-url': templateURI,
-        'store-url': storeURI,
-        'template-constants': storeSettings.CONSTANTS_PATH
+        'store-front-url': storeURI,
+        'template-constants': storeSettings.CONSTANTS_PATH,
     }
 
-
     if (isPreview) {
+
         buildTemplate['partials'] = [
             {name: 'description', tpl: storeSettings.SAMPLE.description},
             {name: 'features', tpl: storeSettings.SAMPLE.features},
-            {name: 'supplied', tpl: storeSettings.SAMPLE.supplied}
+            {name: 'supplied', tpl: storeSettings.SAMPLE.supplied},
+            {name: 'free-shipping', tpl: storeSettings.SAMPLE.freeShipping},
+            {name: 'disclaimer', tpl: ''}
         ]
+
         buildTemplate['template-url'] = '';
         buildTemplate['product-image'] = storeSettings.SAMPLE.productImage;
         buildTemplate['features-image'] = storeSettings.SAMPLE.featuresImage;
         buildTemplate['copyright'] = storeSettings.SAMPLE.copyright;
-        buildTemplate['free-shipping'] = storeSettings.SAMPLE.f;
     }
-
-
-    // console.log(storeSettings.SAMPLE.description);
 
     return buildTemplate;
 };
