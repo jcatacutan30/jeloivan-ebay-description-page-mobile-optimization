@@ -40,25 +40,38 @@ var getHtmlBuildTemplate = function (countryCode) {
     var storeURI = 'http://stores.' + storeSettings.COUNTRY_DOMAINS[countryCode] + '/' + storeSettings.STOREFRONT + '/'
 
     var buildTemplate = {
-        'template-url': templateURI,
-        'store-front-url': storeURI,
-        'template-constants': storeSettings.CONSTANTS_PATH,
+        'partials': [
+            {name: 'template-url', tpl: templateURI},
+            {name: 'store-front-url', tpl: storeURI},
+            {name: 'template-constants', tpl: storeSettings.CONSTANTS_PATH},
+
+            {name: 'description', tpl: "[[description]]"},
+            {name: 'features', tpl: "[[features]]"},
+            {name: 'supplied', tpl: "[[supplied]]"},
+            {name: 'free-shipping', tpl: "[[free-shipping]]"},
+            {name: 'disclaimer', tpl: "[[disclaimer]]"},
+            {name: 'copyright', tpl: "[[copyright]]"},
+            {name: 'product-image', tpl: "[[product-image]]"},
+            {name: 'features-image', tpl: "[[product-image]]"}
+        ]
     }
 
     if (isPreview) {
 
         buildTemplate['partials'] = [
+            {name: 'template-url', tpl: ''},
+            {name: 'store-front-url', tpl: storeURI},
+            {name: 'template-constants', tpl: storeSettings.CONSTANTS_PATH},
+
             {name: 'description', tpl: storeSettings.SAMPLE.description},
             {name: 'features', tpl: storeSettings.SAMPLE.features},
             {name: 'supplied', tpl: storeSettings.SAMPLE.supplied},
             {name: 'free-shipping', tpl: storeSettings.SAMPLE.freeShipping},
-            {name: 'disclaimer', tpl: ''},
-            {name: 'copyright', tpl: storeSettings.SAMPLE.copyright}
+            {name: 'disclaimer', tpl: storeSettings.SAMPLE.disclaimer},
+            {name: 'copyright', tpl: storeSettings.SAMPLE.copyright},
+            {name: 'product-image', tpl: storeSettings.SAMPLE.productImage},
+            {name: 'features-image', tpl: storeSettings.SAMPLE.featuresImage}
         ]
-
-        buildTemplate['template-url'] = '';
-        buildTemplate['product-image'] = storeSettings.SAMPLE.productImage;
-        buildTemplate['features-image'] = storeSettings.SAMPLE.featuresImage;
     }
 
     return buildTemplate;
