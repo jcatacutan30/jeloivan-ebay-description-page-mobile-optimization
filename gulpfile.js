@@ -105,20 +105,23 @@ gulp.task('html', function() {
 
     countries.forEach(function(v, i, a){
 
-        const filterR0s3 = filter([
-            resDir + '*.*',
-            '!' + resDir + '*' + perCountryPlaceholder + '*',
-            resDir + '*' + perCountryPlaceholder + v + '.*'
-        ]);
+            const filterR0s3 = filter([
+                    resDir + '*.*',
+                    '!' + resDir + '*' + perCountryPlaceholder + '*',
+                    resDir + '*' + perCountryPlaceholder + v + '.*'
+            ]);
 
-        gulp.src(resDir + "/*.*")
-            .pipe(sort(function (a, b) { return a.path.length - b.path.length; }))
-            .pipe(filterR0s3)
-            .pipe(rename(function(p){
-                p.basename = p.basename.replace(perCountryPlaceholder + v, '');
-            }))
-            .pipe(build(getHtmlBuildTemplate(v),getHtmlBuildTemplate(v)))
-            .pipe(gulp.dest(getOutputPath(v)));
+            gulp.src(resDir + "/*.*")
+                .pipe(sort(function (a, b) {
+                    return a.path.length - b.path.length;
+                }))
+                .pipe(filterR0s3)
+                .pipe(rename(function (p) {
+                    p.basename = p.basename.replace(perCountryPlaceholder + v, '');
+                }))
+                .pipe(build(getHtmlBuildTemplate(v), getHtmlBuildTemplate(v)))
+                .pipe(gulp.dest(getOutputPath(v)));
+
     });
 });
 
