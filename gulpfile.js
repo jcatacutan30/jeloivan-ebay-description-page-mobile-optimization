@@ -53,7 +53,7 @@ var getHtmlBuildTemplate = function (countryCode) {
             {name: 'disclaimer', tpl: "[[disclaimer]]"},
             {name: 'copyright', tpl: "[[copyright]]"},
             {name: 'product-image', tpl: "[[product-image]]"},
-            {name: 'features-image', tpl: "[[product-image]]"},
+            {name: 'features-image', tpl: "[[features-image]]"},
 
             {name: 'title', tpl: "[[title]]"}
         ]
