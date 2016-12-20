@@ -36,8 +36,9 @@ var getOutputPath = function (countryCode){
 
 var getHtmlBuildTemplate = function (countryCode) {
 
-    var templateURI = urljoin(storeSettings.TEMPLATES_PATH, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, countryCode.toUpperCase())
-    var storeURI = 'http://stores.' + storeSettings.COUNTRY_DOMAINS[countryCode] + '/' + storeSettings.STOREFRONT + '/'
+    var templateURI = urljoin(storeSettings.TEMPLATES_PATH, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, countryCode.toUpperCase());
+    templateURI = "[[template-url]]";
+    var storeURI = 'http://stores.' + storeSettings.COUNTRY_DOMAINS[countryCode] + '/' + storeSettings.STOREFRONT + '/';
 
     var buildTemplate = {
         'partials': [
@@ -52,7 +53,9 @@ var getHtmlBuildTemplate = function (countryCode) {
             {name: 'disclaimer', tpl: "[[disclaimer]]"},
             {name: 'copyright', tpl: "[[copyright]]"},
             {name: 'product-image', tpl: "[[product-image]]"},
-            {name: 'features-image', tpl: "[[product-image]]"}
+            {name: 'features-image', tpl: "[[product-image]]"},
+
+            {name: 'title', tpl: "[[title]]"}
         ]
     }
 
@@ -70,7 +73,9 @@ var getHtmlBuildTemplate = function (countryCode) {
             {name: 'disclaimer', tpl: storeSettings.SAMPLE.disclaimer},
             {name: 'copyright', tpl: storeSettings.SAMPLE.copyright},
             {name: 'product-image', tpl: storeSettings.SAMPLE.productImage},
-            {name: 'features-image', tpl: storeSettings.SAMPLE.featuresImage}
+            {name: 'features-image', tpl: storeSettings.SAMPLE.featuresImage},
+
+            {name: 'title', tpl: storeSettings.SAMPLE.title}
         ]
     }
 
