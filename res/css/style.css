@@ -353,6 +353,14 @@ table {
 	width: 345px;
     height: 187px;
 }
+
+#content1 .left p span.emphasize {
+    font-style: italic;
+    font-weight: bold;
+    color: #000000;
+	text-transform: none;
+}
+
 #other-products-area #other-products-row2 a:nth-child(3) img {	
 	border-right: 0px;
 }
