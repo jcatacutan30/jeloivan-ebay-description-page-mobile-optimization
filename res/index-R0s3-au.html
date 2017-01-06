@@ -9,17 +9,17 @@
 		<div id="header">
 				<div id="top-header">
 					<div id="logo-container">
-						<img id="desktop-logo" src="{{>template-constants}}img/ecell-logo-en.png">
-						<img id="mobile-logo" src="{{>template-constants}}img/ecell-logo-en.png">
+						<img id="desktop-logo" src="{{>template-constants}}img/ecell-logo-{{>country-code}}.png">
+						<img id="mobile-logo" src="{{>template-constants}}img/ecell-logo-{{>country-code}}.png">
 					</div>
 					<div id="customer-support-container">
-					<img id="desktop-sup" src="{{>template-constants}}img/customer-support-uk.png">
-					<a href="{{>template-constants}}img/customer-support-link-au.png"><img id="mobile-sup" src="{{>template-constants}}img/customer-support.png"></a>
-					<a href="{{>template-constants}}img/customer-support-link-au.png"><img id="mobile-sup2" src="{{>template-constants}}img/customer-support-icon.png"></a>
+					<img id="desktop-sup" src="{{>template-constants}}img/customer-support-{{>country-code}}.png">
+					<a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup" src="{{>template-constants}}img/customer-support.png"></a>
+					<a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup2" src="{{>template-constants}}img/customer-support-icon.png"></a>
 						<div id="popup1" class="overlay1">
 							<div class="popup">
 
-								<img src="{{>template-constants}}img/customer-support-au.png">
+								<img src="{{>template-constants}}img/customer-support-{{>country-code}}.png">
 								<a class="close" href="#">&times;</a>
 								<div class="clearer"></div>
 							</div>
@@ -137,10 +137,10 @@
 						<label for="tab2"><img src="{{>template-constants}}img/company.png"><span>COMPANY</span></label>
 
 						<input id="tab3" type="radio" name="tabs">
-						<label for="tab3"><img src="{{>template-constants}}img/support.png"></i><span>SUPPORT</span></label>
+						<label for="tab3"><img src="{{>template-constants}}img/support.png"><span>SUPPORT</span></label>
 
 						<input id="tab4" type="radio" name="tabs">
-						<label for="tab4"><img src="{{>template-constants}}img/copyright.png"></i><span>COPYRIGHT AND DISCLAIMER</span></label>
+						<label for="tab4"><img src="{{>template-constants}}img/copyright.png"><span>COPYRIGHT AND DISCLAIMER</span></label>
 
 						<section id="content1" class="tab-content">
 							<div id="description-info">
@@ -168,7 +168,7 @@
 							<object id="company-tab" data="{{>template-constants}}object/company-tab.html"></object>
 						</section>
 						<section id="content3" class="tab-content">
-							<object id="support-tab" data="{{>template-constants}}object/support-tab-au.html"></object>
+							<object id="support-tab" data="{{>template-constants}}object/support-tab-{{>country-code}}.html"></object>
 						</section>
 						<section id="content4" class="tab-content">
 							<div id="copyright-info">

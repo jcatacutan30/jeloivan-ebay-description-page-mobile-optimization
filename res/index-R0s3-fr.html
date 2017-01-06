@@ -9,8 +9,8 @@
 		<div id="header">
 				<div id="top-header">
 					<div id="logo-container">
-						<img id="desktop-logo" src="{{>template-constants}}img/ecell-logo-fr.png">
-						<img id="mobile-logo" src="{{>template-constants}}img/ecell-logo-fr.png">
+						<img id="desktop-logo" src="{{>template-constants}}img/ecell-logo-{{>country-code}}.png">
+						<img id="mobile-logo" src="{{>template-constants}}img/ecell-logo-{{>country-code}}.png">
 					</div>
 				<div id="customer-support-container">
 					<!--<img id="desktop-sup" src="{{>template-constants}}img/customer-support-fr.png">
@@ -19,7 +19,7 @@
 					//-->
 						<div id="popup1" class="overlay1">
 							<div class="popup">
-								<img src="{{>template-constants}}img/customer-support-fr.png">
+								<img src="{{>template-constants}}img/customer-support-{{>country-code}}.png">
 								<a class="close" href="#">&times;</a>
 								<div class="clearer"></div>
 							</div>
@@ -112,15 +112,15 @@
 					<div id="other-products-area">
 					<h1>CHECK OUT OUR OTHER CASES</h1>
 						<div id="other-products-row1">
-							<a href="{{>store-front-url}}?_nkw=Hard+Case"><img src="{{>template-constants}}img/product-types/prod-hc-fr.png"></a>
-							<img class="other-cases-image" src="{{>template-constants}}img/product-types/prod-text-fr.png">
-							<a href="{{>store-front-url}}?_nkw=Silicone+Case"><img src="{{>template-constants}}img/product-types/prod-tp-fr.png"></a>
+							<a href="{{>store-front-url}}?_nkw=Hard+Case"><img src="{{>template-constants}}img/product-types/prod-hc-{{>country-code}}.png"></a>
+							<img class="other-cases-image" src="{{>template-constants}}img/product-types/prod-text-{{>country-code}}.png">
+							<a href="{{>store-front-url}}?_nkw=Silicone+Case"><img src="{{>template-constants}}img/product-types/prod-tp-{{>country-code}}.png"></a>
 						</div>
 				</div>
 			</div>
                 <div class="other-products-wrapper"
                     <div id="other-products-row2">
-                        <object id="other-product-scroller" data="{{>template-constants}}object/other-products-fr.html"></object>
+                        <object id="other-product-scroller" data="{{>template-constants}}object/other-products-{{>country-code}}.html"></object>
                     </div>
                 </div>
 			</div>
@@ -138,10 +138,10 @@
 						<label for="tab2"><img src="{{>template-constants}}img/company.png"><span>Enterprise</span></label>
 
 						<input id="tab3" type="radio" name="tabs">
-						<label for="tab3"><img src="{{>template-constants}}img/support.png"></i><span>Assistance</span></label>
+						<label for="tab3"><img src="{{>template-constants}}img/support.png"><span>Assistance</span></label>
 
 						<input id="tab4" type="radio" name="tabs">
-						<label for="tab4"><img src="{{>template-constants}}img/copyright.png"></i><span class="long-frsc">Copyright et d&egrave;menti</span></label>
+						<label for="tab4"><img src="{{>template-constants}}img/copyright.png"><span class="long-frsc">Copyright et d&egrave;menti</span></label>
 
 						<section id="content1" class="tab-content">
 							<div id="description-info">
@@ -171,10 +171,10 @@
 							</div>
 						</section>
 						<section id="content2" class="tab-content">
-							<object id="company-tab" data="{{>template-constants}}object/company-tab-fr.html"></object>
+							<object id="company-tab" data="{{>template-constants}}object/company-tab-{{>country-code}}.html"></object>
 						</section>
 						<section id="content3" class="tab-content">
-							<object id="support-tab" data="{{>template-constants}}object/support-tab-fr.html"></object>
+							<object id="support-tab" data="{{>template-constants}}object/support-tab-{{>country-code}}.html"></object>
 						</section>
 						<section id="content4" class="tab-content">
 							<div id="copyright-info">
@@ -188,7 +188,7 @@
 	</div>
 	<div class="wrapper">
 		<div id="footer">
-		<object id="other-product-scroller" data="{{>template-constants}}object/footer-fr.html"></object>
+		<object id="other-product-scroller" data="{{>template-constants}}object/footer-{{>country-code}}.html"></object>
 		</div>
 	</div>
 </div>
