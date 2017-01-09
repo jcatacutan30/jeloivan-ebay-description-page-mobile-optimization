@@ -54,17 +54,17 @@ a:hover, a:active {
 }
 /* css change color for lisences */
 
-.desc-note {
-	font-style: italic;
-	color: #152b73
+#desc-details p.note {
+    font-style: italic;
+    color: #152b73;
 }
 
 #product-images-container #title-area {
-	background: #152b73;
+    background: #152b73;
 }
 
-.desc-emphasize {
-	color: #152b73;
+#content1 .left p span.emphasize {
+    background: #152b73;
 }
 /* css change color for lisences */
 
