@@ -54,7 +54,7 @@ a:hover, a:active {
 }
 /* css change color for lisences */
 
-#desc-details p.note {
+p.note {
     font-style: italic;
     color: #152b73;
 }
