@@ -38,12 +38,11 @@ var getHtmlBuildTemplate = function (countryCode) {
 
     var templateURI = urljoin(storeSettings.TEMPLATES_PATH, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, countryCode.toUpperCase());
     templateURI = "[[template-url]]";
-    var storeURI = 'http://stores.' + storeSettings.COUNTRY_DOMAINS[countryCode] + '/' + storeSettings.STOREFRONT + '/';
 
     var buildTemplate = {
         'partials': [
             {name: 'template-url', tpl: templateURI},
-            {name: 'store-front-url', tpl: storeURI},
+            {name: 'store-front-url', tpl: 'http://stores.[[store-url]]/' + storeSettings.STOREFRONT + '/'},
             {name: 'template-constants', tpl: storeSettings.CONSTANTS_PATH},
 
             {name: 'description', tpl: "[[description]]"},
@@ -54,6 +53,7 @@ var getHtmlBuildTemplate = function (countryCode) {
             {name: 'copyright', tpl: "[[copyright]]"},
             {name: 'product-image', tpl: "[[product-image]]"},
             {name: 'features-image', tpl: "[[features-image]]"},
+            {name: 'country-code', tpl: "[[country-code]]"},
 
             {name: 'title', tpl: "[[title]]"}
         ]
@@ -63,7 +63,7 @@ var getHtmlBuildTemplate = function (countryCode) {
 
         buildTemplate['partials'] = [
             {name: 'template-url', tpl: ''},
-            {name: 'store-front-url', tpl: storeURI},
+            {name: 'store-front-url', tpl: 'http://stores.' + storeSettings.COUNTRY_DOMAINS[countryCode] + '/' + storeSettings.STOREFRONT + '/'},
             {name: 'template-constants', tpl: storeSettings.CONSTANTS_PATH},
 
             {name: 'description', tpl: storeSettings.SAMPLE.description},
@@ -74,6 +74,7 @@ var getHtmlBuildTemplate = function (countryCode) {
             {name: 'copyright', tpl: storeSettings.SAMPLE.copyright},
             {name: 'product-image', tpl: storeSettings.SAMPLE.productImage},
             {name: 'features-image', tpl: storeSettings.SAMPLE.featuresImage},
+            {name: 'country-code', tpl: countryCode},
 
             {name: 'title', tpl: storeSettings.SAMPLE.title}
         ]
