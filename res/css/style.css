@@ -384,6 +384,7 @@ table {
 
 #detail-text-area img.header-icon {
     display: none;
+    margin: 15px;
 }
 
 #detail-text-area .tab_container span {
