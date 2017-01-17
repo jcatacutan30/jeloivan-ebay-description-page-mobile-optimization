@@ -58,6 +58,7 @@ var getHtmlBuildTemplate = function (countryCode) {
             {name: 'header-comp', tpl: "[[header-comp]]"},
             {name: 'header-supp', tpl: "[[header-supp]]"},
             {name: 'header-copy', tpl: "[[header-copy]]"},
+            {name: 'country-domain', tpl: "[[country-domain]]"},
 
             {name: 'title', tpl: "[[title]]"}
         ]
@@ -82,6 +83,7 @@ var getHtmlBuildTemplate = function (countryCode) {
             {name: 'header-comp', tpl: storeSettings.SAMPLE.headerCompany},
             {name: 'header-supp', tpl: storeSettings.SAMPLE.headerSupport},
             {name: 'header-copy', tpl: storeSettings.SAMPLE.headerCopyright},
+            {name: 'country-domain', tpl: storeSettings.COUNTRY_DOMAINS[countryCode]},
             {name: 'country-code', tpl: countryCode},
 
             {name: 'title', tpl: storeSettings.SAMPLE.title}
