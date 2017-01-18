@@ -55,6 +55,7 @@ a:hover, a:active {
 /* css change color for lisences */
 
 p.note {
+    margin-top: 5px;
     font-style: italic;
     color: #000000;
 }
@@ -394,10 +395,18 @@ table {
 #detail-text-area label img {
     background-color: #777777;
 }
+
+#description-info > .divider-border:nth-child(2) {
+    display: block !important;
+    border-bottom: 1px solid #e3e3e3;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
 #content1 .left {
     display: inline-block;
-    width: 740px;
-    min-height: 482px;
     margin-top: 20px;
     margin-bottom: 26px;
     border-right: 1px solid #e3e3e3;
@@ -420,16 +429,24 @@ table {
 vertical-align: top;
     display: inline-block;
     margin: 18px auto auto 10px;
-    width: 275px;
 }
 #content1 .desc-details {
     margin-left: 28px;
     font-family: "Source Sans Pro", sans-serif;
     font-size: 14px;
     color: #545454;
-    width: 225px;
+    width: 30.4%;
     margin-bottom: 20px;
+    display: inline-block;
+    float: left;
+    border-right: 1px solid #e3e3e3;
+    height: 160px;
 }
+
+#content1 .desc-details:nth-child(5) {
+    border-right: none;
+}
+
 #content1 .right ul {
     list-style-image: url("../img/check.png");
     margin-left: 22px;
@@ -442,7 +459,7 @@ vertical-align: top;
     color: #545454;
     line-height: 16px;
     margin-top: 10px;
-    margin-bottom: 9px;
+    margin-bottom: 15px;
 }
 #company-info, #copyright-info {
 	color: #555555;
@@ -1522,6 +1539,17 @@ span.long-desc {
 
 
 /* 3rd media query */
+
+@media only screen and (max-width : 1024px) {
+    #content1 .desc-details {
+        width: 80%;
+        margin-bottom: 20px;
+        display: inline-block;
+        float: none;
+        border-right: none;
+        height: auto;
+    }
+}
 
 @media only screen and (min-width : 1024px) and (max-width : 1118px) {
 
