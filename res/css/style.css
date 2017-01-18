@@ -426,9 +426,9 @@ table {
     font-weight: bold;
 }
 #content1 .right {
-vertical-align: top;
+    vertical-align: top;
     display: inline-block;
-    margin: 18px auto auto 10px;
+    margin: 18px auto 25px 10px;
 }
 #content1 .desc-details {
     margin-left: 28px;
