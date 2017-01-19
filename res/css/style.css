@@ -45,6 +45,11 @@ q:before, q:after {
 }
 
 /* Don't kill focus outline for keyboard users: http://24ways.org/2009/dont-lose-your-focus */
+
+::-webkit-scrollbar {
+    display: none;
+}
+
 a:hover, a:active {
     outline: none;
 }
@@ -623,34 +628,34 @@ table {
 }
 
 
-@media only screen and (min-width: 660px) and (max-width: 1024px) {
+@media only screen and (min-width: 700px) and (max-width: 1024px) {
 
     #company-tab {
-        height: 550px;
+        height: 500px;
     }
 
 }
 
-@media only screen and (min-width: 500px) and (max-width: 660px) {
+@media only screen and (min-width: 580px) and (max-width: 700px) {
 
     #company-tab {
-        height: 690px;
+        height: 580px;
     }
 
 }
 
-@media only screen and (min-width: 420px) and (max-width: 500px) {
+@media only screen and (min-width: 470px) and (max-width: 580px) {
 
     #company-tab {
-        height: 800px;
+        height: 670px;
     }
 
 }
 
-@media only screen and (min-width: 380px) and (max-width: 420px) {
+@media only screen and (min-width: 380px) and (max-width: 470px) {
 
     #company-tab {
-        height: 900px;
+        height: 850px;
     }
 
 }
@@ -658,7 +663,7 @@ table {
 @media only screen and (min-width: 56px) and (max-width: 380px) {
 
     #company-tab {
-        height: 1000px;
+        height: 930px;
     }
 
 }
