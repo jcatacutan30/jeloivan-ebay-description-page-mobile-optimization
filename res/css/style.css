@@ -392,11 +392,11 @@ table {
     display: none;
     margin: 15px;
 }
-
+/*
 #detail-text-area .tab_container span {
     text-transform: uppercase;
 }
-
+*/
 #detail-text-area label img {
     background-color: #777777;
 }
