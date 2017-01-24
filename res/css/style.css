@@ -631,7 +631,7 @@ table {
 @media only screen and (min-width: 700px) and (max-width: 1024px) {
 
     #company-tab {
-        height: 500px;
+        height: 530px;
     }
 
 }
@@ -639,7 +639,7 @@ table {
 @media only screen and (min-width: 580px) and (max-width: 700px) {
 
     #company-tab {
-        height: 580px;
+        height: 600px;
     }
 
 }
@@ -647,7 +647,7 @@ table {
 @media only screen and (min-width: 470px) and (max-width: 580px) {
 
     #company-tab {
-        height: 670px;
+        height: 690px;
     }
 
 }
@@ -655,7 +655,7 @@ table {
 @media only screen and (min-width: 380px) and (max-width: 470px) {
 
     #company-tab {
-        height: 850px;
+        height: 870px;
     }
 
 }
@@ -663,7 +663,7 @@ table {
 @media only screen and (min-width: 56px) and (max-width: 380px) {
 
     #company-tab {
-        height: 930px;
+        height: 950px;
     }
 
 }
