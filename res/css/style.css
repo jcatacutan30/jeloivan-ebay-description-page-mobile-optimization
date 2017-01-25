@@ -445,7 +445,6 @@ table {
     display: inline-block;
     float: left;
     border-right: 1px solid #e3e3e3;
-    height: 160px;
 }
 
 #content1 .desc-details:nth-child(5) {
