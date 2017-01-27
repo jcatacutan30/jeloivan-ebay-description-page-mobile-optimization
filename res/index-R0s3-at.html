@@ -14,8 +14,8 @@
 					</div>
 					<div id="customer-support-container">
 					<img id="desktop-sup" src="{{>template-constants}}img/customer-support-{{>country-code}}.png">
-					<a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup" src="{{>template-constants}}img/customer-support-phone-{{>country-code}}.png"></a>
-					<a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup2" src="{{>template-constants}}img/customer-support-icon.png"></a>
+                        <a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup" src="{{>template-constants}}img/customer-support-phone-{{>country-code}}.png"></a>
+                        <a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup2" src="{{>template-constants}}img/customer-support-icon-{{>country-code}}.png"></a>
 						<div id="popup1" class="overlay1">
 							<div class="popup">
 								<img src="{{>template-constants}}img/customer-support-{{>country-code}}.png">
@@ -143,10 +143,11 @@
 
 						<section id="content1" class="tab-content">
 							<div id="description-info">
-								<div class="left">
-									{{>description}}
-									{{>disclaimer}}
-								</div>
+                                <div class="left" vocab="http://schema.org/" typeof="Product">
+                                    <span property="description">
+							        {{>description}}
+                                    </span>
+                                </div>
 								<div class="divider-border"></div>
 								<div class="right">
 									<div class="desc-details">
@@ -186,7 +187,7 @@
 	</div>
 	<div class="wrapper">
 		<div id="footer">
-		<object id="other-product-scroller" data="{{>template-constants}}object/footer-{{>country-code}}.html"></object>
+		<object id="object-footer" data="{{>template-constants}}object/footer-{{>country-code}}.html"></object>
 		</div>
 	</div>
 </div>

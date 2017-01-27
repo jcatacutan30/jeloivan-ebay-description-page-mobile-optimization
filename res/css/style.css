@@ -45,6 +45,11 @@ q:before, q:after {
 }
 
 /* Don't kill focus outline for keyboard users: http://24ways.org/2009/dont-lose-your-focus */
+
+::-webkit-scrollbar {
+    display: none;
+}
+
 a:hover, a:active {
     outline: none;
 }
@@ -173,7 +178,7 @@ table {
 
 #company-tab {
     width: 100%;
-    height: 450px;
+    height: 550px;
 }
 
 #support-tab {
@@ -387,11 +392,11 @@ table {
     display: none;
     margin: 15px;
 }
-
+/*
 #detail-text-area .tab_container span {
     text-transform: uppercase;
 }
-
+*/
 #detail-text-area label img {
     background-color: #777777;
 }
@@ -440,7 +445,6 @@ table {
     display: inline-block;
     float: left;
     border-right: 1px solid #e3e3e3;
-    height: 160px;
 }
 
 #content1 .desc-details:nth-child(5) {
@@ -623,31 +627,31 @@ table {
 }
 
 
-@media only screen and (min-width: 660px) and (max-width: 1024px) {
+@media only screen and (min-width: 700px) and (max-width: 1024px) {
 
     #company-tab {
-        height: 550px;
+        height: 580px;
     }
 
 }
 
-@media only screen and (min-width: 500px) and (max-width: 660px) {
+@media only screen and (min-width: 580px) and (max-width: 700px) {
 
     #company-tab {
-        height: 690px;
+        height: 650px;
     }
 
 }
 
-@media only screen and (min-width: 420px) and (max-width: 500px) {
+@media only screen and (min-width: 470px) and (max-width: 580px) {
 
     #company-tab {
-        height: 800px;
+        height: 740px;
     }
 
 }
 
-@media only screen and (min-width: 380px) and (max-width: 420px) {
+@media only screen and (min-width: 380px) and (max-width: 470px) {
 
     #company-tab {
         height: 900px;
@@ -658,7 +662,7 @@ table {
 @media only screen and (min-width: 56px) and (max-width: 380px) {
 
     #company-tab {
-        height: 1000px;
+        height: 1070px;
     }
 
 }
@@ -936,7 +940,7 @@ table {
     }
 
     #footer {
-        width: 85%;
+        width: 100%;
         margin: 0 auto;
     }
 
@@ -1283,7 +1287,7 @@ table {
     }
 
     #footer {
-        width: 85%;
+        width: 100%;
         margin: 0 auto;
     }
 
