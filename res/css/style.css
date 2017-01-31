@@ -62,24 +62,24 @@ a:hover, a:active {
 p.note {
     margin-top: 5px;
     font-style: italic;
-    color: #000000;
+    color: #003493;
 }
 
 #product-images-container #title-area {
-    background: #000000;
+    background: #003493;
 }
 
 #content1 .left p span.emphasize {
-    color: #000000;
+    color: #003493;
 }
 
 .tab_container [id^="tab"]:checked + label {
-    box-shadow: inset 0 3px #000000 !important;
+    box-shadow: inset 0 3px #003493 !important;
 
 }
 
 .tab_container [id^="tab"]:checked + label img {
-    background-color: #000000 !important;
+    background-color: #003493 !important;
 }
 
 
