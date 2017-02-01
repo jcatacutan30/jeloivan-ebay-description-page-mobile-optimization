@@ -349,6 +349,10 @@ table {
     display: none;
 }
 
+#object-other-products {
+    display: none;
+}
+
 #other-products-area .other-cases-image {
     border-right: solid 1px #e3e3e3;
     border-left: solid 1px #e3e3e3;
@@ -895,6 +899,12 @@ table {
         margin-bottom: 10px;
     }
 
+    #object-other-products {
+        display: block;
+        width: 100%;
+        height: 55px;
+    }
+
     #detail-text-area {
         width: 100%;
         border-left: none;
@@ -1242,6 +1252,12 @@ table {
         margin-bottom: 10px;
     }
 
+    #object-other-products {
+        display: block;
+        width: 100%;
+        height: 55px;
+    }
+
     #detail-text-area {
         width: 100%;
         border-left: none;
@@ -1398,6 +1414,12 @@ table {
         text-transform: uppercase;
         color: #979797;
         margin-bottom: 10px;
+    }
+
+    #object-other-products {
+        display: block;
+        width: 100%;
+        height: 55px;
     }
 
 }
@@ -1874,6 +1896,12 @@ table {
         text-transform: uppercase;
         color: #979797;
         margin-bottom: 10px;
+    }
+
+    #object-other-products {
+        display: block;
+        width: 100%;
+        height: 55px;
     }
 
     #detail-text-area {
