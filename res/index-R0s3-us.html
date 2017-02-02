@@ -14,8 +14,8 @@
 					</div>
 					<div id="customer-support-container">
 					<img id="desktop-sup" src="{{>template-constants}}img/customer-support-{{>country-code}}.png">
-                        <a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup" src="{{>template-constants}}img/customer-support-phone-{{>country-code}}.png"></a>
-                        <a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup2" src="{{>template-constants}}img/customer-support-icon-{{>country-code}}.png"></a>
+					<a href="{{>template-constants}}img/customer-support-link.png"><img id="mobile-sup" src="{{>template-constants}}img/customer-support-{{>country-code}}.png"></a>
+					<a href="{{>template-constants}}img/customer-support-link.png"><img id="mobile-sup2" src="{{>template-constants}}img/customer-support-logo-{{>country-code}}.png"></a>
 						<div id="popup1" class="overlay1">
 							<div class="popup">
 								<img src="{{>template-constants}}img/customer-support-{{>country-code}}.png">
@@ -109,12 +109,12 @@
 				<div id="other-products-area-container">
 			<div class="wrapper">
 					<div id="other-products-area">
-					<h1>CHECK OUT OUR OTHER CASES</h1>
-						<div id="other-products-row1">
-							<a href="{{>store-front-url}}?_nkw=Hard+Case"><img src="{{>template-constants}}img/product-types/prod-hc.png"></a>
-							<img class="other-cases-image" src="{{>template-constants}}img/product-types/prod-text.png">
-							<a href="{{>store-front-url}}?_nkw=Silicone+Case"><img src="{{>template-constants}}img/product-types/prod-tp.png"></a>
-						</div>
+                        <object id="object-other-products" data="{{>template-constants}}object/checkout-other-cases-{{>country-code}}.html"></object>
+                        <div id="other-products-row1">
+                            <a href="http://stores.{{>country-domain}}/E-Cell-Global/?_nkw=Hard+Case"><img src="{{>template-constants}}img/product-types/prod-hc-{{>country-code}}.png"></a>
+                            <img class="other-cases-image" src="{{>template-constants}}img/product-types/prod-text-{{>country-code}}.png">
+                            <a href="http://stores.{{>country-domain}}/E-Cell-Global/?_nkw=Silicone+Case"><img src="{{>template-constants}}img/product-types/prod-tp-{{>country-code}}.png"></a>
+                        </div>
 				</div>
 			</div>
 			<div class="other-products-wrapper"
@@ -170,7 +170,7 @@
 							</div>
 						</section>
 						<section id="content2" class="tab-content">
-							<object id="company-tab" data="{{>template-constants}}object/company-tab-{{>country-code}}.html"></object>
+							<object id="company-tab" data="{{>template-constants}}object/company-tab.html"></object>
 						</section>
 						<section id="content3" class="tab-content">
 							<object id="support-tab" data="{{>template-constants}}object/support-tab-{{>country-code}}.html"></object>
