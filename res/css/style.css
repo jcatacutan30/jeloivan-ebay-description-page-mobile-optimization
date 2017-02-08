@@ -82,6 +82,9 @@ p.note {
     background-color: #05080d !important;
 }
 
+.banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
+    outline: 1px solid #000000;
+}
 
 /* css change color for lisences EOL */
 
@@ -155,9 +158,6 @@ table {
     float: left;
 }
 
-.banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
-    outline: 1px solid #000000;
-}
 
 #body-content {
     margin-top:10px
