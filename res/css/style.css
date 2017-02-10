@@ -83,7 +83,7 @@ p.note {
 }
 
 .banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
-    outline: 1px solid #000000;
+    outline: 1px solid #adaeb7;
 }
 
 /* css change color for lisences EOL */
