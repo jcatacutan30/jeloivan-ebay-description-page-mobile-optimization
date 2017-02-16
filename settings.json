@@ -5,6 +5,7 @@
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
     "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/HC",
+    "MAIN_BANNER": "http://www.elcellonline.com/ebaytemplates/_constants/_constants/img",
     "TEMPLATE_CODE": "HC",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
