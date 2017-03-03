@@ -82,8 +82,8 @@ p.note {
     background-color: #80bd37 !important;
 }
 
-.banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
-    outline: 1px solid #80bd37;
+.banner-container:nth-child(1):hover, .banner-container:nth-child(2):hover {
+    outline: 1px solid #80bd37 !important;
 }
 
 /* css change color for lisences EOL */
@@ -117,9 +117,15 @@ table {
     clear: both;
 }
 
+#top-header .bottom {
+    margin-top: -44px;
+}
 
 #logo-container {
     display: inline-block;
+    z-index: 1;
+    position: relative;
+    left: 15px;
 }
 
 #logo-container #mobile-logo {
@@ -134,6 +140,16 @@ table {
     margin-right: 15px;
 }
 
+#positive-feedback {
+    position: absolute;
+    top: 65px;
+    margin-left: 214px;
+}
+
+#visit-shop {
+    margin-left: 196px;
+}
+
 #customer-support-container #mobile-sup {
     display:none;
 }
@@ -145,10 +161,18 @@ table {
 #top-banner-container {
     font-size:0;
     margin: 10px auto 10px auto;
+
 }
+
+#top-banner-border {
+    border-bottom: 5px solid #7c7c7c;
+    margin-bottom: 10px;
+}
+
 
 #top-banner-container .banner-container:nth-child(4) {
     margin-right: 0px;
+    width: 516px;
 }
 
 .banner-container {
@@ -156,8 +180,18 @@ table {
     height: auto;
     margin: 0 9px 0 0;
     float: left;
+    outline: 1px solid #e3e3e3;
 }
 
+.banner-container:nth-child(3){
+    display:none;
+}
+
+#visit-store-bar {
+    background: url("../img/sub-head-bg.png") repeat-x;
+    height: 44px;
+    position: relative;
+}
 
 #body-content {
     margin-top:10px
@@ -189,7 +223,7 @@ table {
 /* End of Objects */
 
 #brands {
-    margin-bottom: 10px;
+    display: none;
 }
 
 #brands h1 {
@@ -680,6 +714,14 @@ table {
 
 
 
+@media only screen and (min-width: 481px) and (max-width: 1024px) {
+
+    #top-banner-container .banner-container:nth-child(4) {
+        margin-right: 0px;
+        width: 49.3%;
+    }
+
+}
 
 
 
@@ -968,12 +1010,57 @@ table {
     }
 }
 
+@media only screen and (min-width: 360px) and (max-width: 378px) {
+
+    #positive-feedback {
+        top: 60px !important;
+        margin-left: 193px !important;
+    }
+}
+
+@media only screen and (min-width: 350px) and (max-width: 360px) {
+
+    #positive-feedback {
+        top: 60px !important;
+        margin-left: 180px !important;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 360px) {
+
+    #logo-container {
+        left: 0px;
+    }
+
+    #visit-shop {
+        margin-left: 140px;
+    }
+
+    #desktop-logo {
+        width: 150px !important;
+    }
+
+    #positive-feedback {
+        top: 60px !important;
+        margin-left: 170px !important;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 550px) {
+
+    #top-banner-container .banner-container:nth-child(4) {
+        margin-right: 0px;
+        width: 100% !important;
+    }
+}
+
 @media only screen and (min-width: 320px) and (max-width: 500px) {
     #top-banner-container .banner-container {
         width: 49.7% !important;
         height: auto;
         margin: 0;
     }
+
 
     #top-banner-container .banner {
         width: 100%;
@@ -1077,10 +1164,20 @@ table {
         width: 100% !important;
     }
 
-    #logo-container #desktop-logo {
-        width: 240px;
+    #desktop-logo {
+        width: 180px;
     }
 
+    #positive-feedback {
+        top: 75px;
+    }
+
+    #feedback-banner {
+        width: 130px;
+    }
+    #desktop-sup {
+        width: 270px;
+    }
 
     #customer-support-container #desktop-sup {
         display: none;
@@ -1433,14 +1530,21 @@ table {
         width: 100%;
     }
 
-
-    #logo-container #desktop-logo {
-        width: 300px;
+    #desktop-logo {
+        width: 180px;
     }
 
+    #positive-feedback {
+        top: 75px;
+    }
+
+    #feedback-banner {
+        width: 130px;
+    }
     #desktop-sup {
-        width: 390px;
+        width: 270px;
     }
+
     #top-banner-container .banner {
         width: 100%;
         height: auto;
@@ -1725,11 +1829,18 @@ table {
     }
 
     #desktop-logo {
-        width: 300px;
+        width: 200px;
     }
 
+    #positive-feedback {
+        top: 75px;
+    }
+
+    #feedback-banner {
+        width: 130px;
+    }
     #desktop-sup {
-        width: 390px;
+        width: 270px;
     }
     #top-banner-container .banner {
         width: 100%;
