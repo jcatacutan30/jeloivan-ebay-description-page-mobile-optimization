@@ -1040,10 +1040,24 @@ table {
         width: 150px !important;
     }
 
+    #feedback-banner {
+        width: 115px !important;
+    }
+
     #positive-feedback {
         top: 60px !important;
         margin-left: 170px !important;
     }
+}
+
+@media only screen and (min-width: 340px) and (max-width: 350px) {
+
+
+    #visit-shop {
+        margin-left: 186px;
+    }
+
+
 }
 
 @media only screen and (min-width: 320px) and (max-width: 550px) {
