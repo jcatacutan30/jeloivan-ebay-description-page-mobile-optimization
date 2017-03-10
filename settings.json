@@ -4,8 +4,8 @@
     "STORE_CODE": "ecell",
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
-    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/JFC",
-    "TEMPLATE_CODE": "JFC",
+    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/JFC-CCASE",
+    "TEMPLATE_CODE": "JFC-CCASE",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
 
