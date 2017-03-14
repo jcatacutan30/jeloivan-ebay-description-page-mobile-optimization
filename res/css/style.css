@@ -441,7 +441,6 @@ table {
 }
 #content1 .right {
     vertical-align: top;
-    display: inline-block;
     margin: 18px auto 25px 10px;
 }
 #content1 .desc-details {
