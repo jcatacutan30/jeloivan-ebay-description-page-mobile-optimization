@@ -4,8 +4,8 @@
     "STORE_CODE": "ecell",
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
-    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/STREK",
-    "TEMPLATE_CODE": "STREK",
+    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/MARC",
+    "TEMPLATE_CODE": "MARC",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
 
