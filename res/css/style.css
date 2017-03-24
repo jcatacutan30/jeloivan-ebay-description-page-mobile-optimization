@@ -1009,14 +1009,6 @@ table {
     }
 }
 
-@media only screen and (min-width: 360px) and (max-width: 378px) {
-
-    #positive-feedback {
-        top: 60px !important;
-        margin-left: 193px !important;
-    }
-}
-
 @media only screen and (min-width: 350px) and (max-width: 360px) {
 
     #positive-feedback {
@@ -1047,16 +1039,6 @@ table {
         top: 60px !important;
         margin-left: 170px !important;
     }
-}
-
-@media only screen and (min-width: 340px) and (max-width: 350px) {
-
-
-    #visit-shop {
-        margin-left: 186px;
-    }
-
-
 }
 
 @media only screen and (min-width: 320px) and (max-width: 550px) {
@@ -1454,11 +1436,14 @@ table {
     }
 }
 
-
-@media only screen and (min-width: 481px) and (max-width: 767px) {
+@media only screen and (min-width: 481px) and (max-width: 720px) {
     #customer-support-container #desktop-sup {
         display: none;
     }
+}
+
+@media only screen and (min-width: 481px) and (max-width: 767px) {
+
 
     #customer-support-container #mobile-sup {
         display: inline-block;
@@ -1543,19 +1528,8 @@ table {
         width: 100%;
     }
 
-    #desktop-logo {
-        width: 180px;
-    }
-
-    #positive-feedback {
-        top: 75px;
-    }
-
     #feedback-banner {
         width: 130px;
-    }
-    #desktop-sup {
-        width: 270px;
     }
 
     #top-banner-container .banner {
@@ -1839,14 +1813,6 @@ table {
 
     .other-products-wrapper {
         width: 100%;
-    }
-
-    #desktop-logo {
-        width: 200px;
-    }
-
-    #positive-feedback {
-        top: 75px;
     }
 
     #feedback-banner {
