@@ -4,8 +4,8 @@
     "STORE_CODE": "ecell",
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
-    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/MMAN",
-    "TEMPLATE_CODE": "MMAN",
+    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/JLEN",
+    "TEMPLATE_CODE": "JLEN",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
 
