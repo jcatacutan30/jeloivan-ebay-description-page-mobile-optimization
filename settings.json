@@ -4,8 +4,8 @@
     "STORE_CODE": "ecell",
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
-    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/1D-CCASE",
-    "TEMPLATE_CODE": "1D-CCASE",
+    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/1D-CCASE-XMAS",
+    "TEMPLATE_CODE": "1D-CCASE-XMAS",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
 
