@@ -446,7 +446,6 @@ table {
 }
 #content1 .right {
     vertical-align: top;
-    display: inline-block;
     margin: 18px auto 25px 10px;
 }
 #content1 .desc-details {
@@ -1087,6 +1086,10 @@ table {
         width: 100% !important;
     }
 
+    #logo-container {
+        width: 240px !important;
+    }
+
     #logo-container #desktop-logo {
         width: 240px;
     }
@@ -1355,15 +1358,43 @@ table {
 }
 
 
-@media only screen and (min-width: 481px) and (max-width: 767px) {
+@media only screen and (min-width: 660px) and (max-width: 767px) {
     #customer-support-container #desktop-sup {
+        display: inline-block;
+    }
+
+    #customer-support-container {
+        margin-top: 35px;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 660px) {
+    #customer-support-container #mobile-sup {
+        display: none !important;
+    }
+    #customer-support-container #desktop-sup {
+        display: none !important;
+    }
+    #customer-support-container {
+        display: none !important
+    }
+
+    #logo-container {
+        display: block;
+        width: 300px;
+        margin: 0 auto;
+    }
+
+
+
+    #customer-support-container #mobile-sup2 {
         display: none;
     }
 
-    #customer-support-container #mobile-sup {
-        display: inline-block;
-        margin-top: -10px;
-    }
+}
+
+
+@media only screen and (min-width: 481px) and (max-width: 767px) {
 
     #brands-scroller {
         width: 100% !important;
@@ -1448,9 +1479,6 @@ table {
         width: 300px;
     }
 
-    #desktop-sup {
-        width: 390px;
-    }
     #top-banner-container .banner {
         width: 100%;
         height: auto;
@@ -1738,8 +1766,8 @@ table {
         width: 300px;
     }
 
-    #desktop-sup {
-        width: 390px;
+    #customer-support-container {
+        margin-top: 35px;
     }
     #top-banner-container .banner {
         width: 100%;
