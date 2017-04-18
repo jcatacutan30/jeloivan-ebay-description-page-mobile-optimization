@@ -190,6 +190,12 @@ table {
     height: 470px;
 }
 
+#visit-store-bar {
+    background: url("../img/bar-bg.jpg") repeat-x;
+    height: 44px;
+    position: relative;
+}
+
 /* End of Objects */
 
 #brands {
