@@ -88,10 +88,6 @@ p.note {
 
 /* css change color for lisences EOL */
 
-#top-banner-container img.banner {
-    outline: 1px solid #e3e3e3;
-}
-
 span.long-desc {
     font-size: 10px;
 }
@@ -122,11 +118,14 @@ table {
 }
 
 #top-header .bottom {
-    margin-top: 20px;
+    margin-top: -44px;
 }
 
 #logo-container {
     display: inline-block;
+    z-index: 1;
+    position: relative;
+    left: 15px;
 }
 
 #logo-container #mobile-logo {
@@ -141,6 +140,16 @@ table {
     margin-right: 15px;
 }
 
+#positive-feedback {
+    position: absolute;
+    top: 65px;
+    margin-left: 214px;
+}
+
+#visit-shop {
+    margin-left: 196px;
+}
+
 #customer-support-container #mobile-sup {
     display:none;
 }
@@ -152,10 +161,18 @@ table {
 #top-banner-container {
     font-size:0;
     margin: 10px auto 10px auto;
+
 }
+
+#top-banner-border {
+    border-bottom: 5px solid #7c7c7c;
+    margin-bottom: 10px;
+}
+
 
 #top-banner-container .banner-container:nth-child(4) {
     margin-right: 0px;
+    width: 516px;
 }
 
 .banner-container {
@@ -163,8 +180,18 @@ table {
     height: auto;
     margin: 0 9px 0 0;
     float: left;
+    outline: 1px solid #e3e3e3;
 }
 
+.banner-container:nth-child(3){
+    display:none;
+}
+
+#visit-store-bar {
+    background: url("../img/sub-head-bg.png") repeat-x;
+    height: 44px;
+    position: relative;
+}
 
 #body-content {
     margin-top:10px
@@ -193,16 +220,10 @@ table {
     height: 470px;
 }
 
-#visit-store-bar {
-    background: url("../img/bar-bg.jpg") repeat-x;
-    height: 44px;
-    position: relative;
-}
-
 /* End of Objects */
 
 #brands {
-    margin-bottom: 10px;
+    display: none;
 }
 
 #brands h1 {
@@ -353,7 +374,7 @@ table {
 #other-products-area {
     font-size: 0;
     border: solid 1px #e3e3e3;
-    overflow: hidden;
+    /*overflow: hidden;*/
     width: 1040px;
     margin: 10px 0 0 0;
 }
@@ -692,6 +713,14 @@ table {
 
 
 
+@media only screen and (min-width: 481px) and (max-width: 1024px) {
+
+    #top-banner-container .banner-container:nth-child(4) {
+        margin-right: 0px;
+        width: 49.3%;
+    }
+
+}
 
 
 
@@ -980,12 +1009,53 @@ table {
     }
 }
 
+@media only screen and (min-width: 350px) and (max-width: 360px) {
+
+    #positive-feedback {
+        top: 60px !important;
+        margin-left: 180px !important;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 360px) {
+
+    #logo-container {
+        left: 0px;
+    }
+
+    #visit-shop {
+        margin-left: 140px;
+    }
+
+    #desktop-logo {
+        width: 150px !important;
+    }
+
+    #feedback-banner {
+        width: 115px !important;
+    }
+
+    #positive-feedback {
+        top: 60px !important;
+        margin-left: 170px !important;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 550px) {
+
+    #top-banner-container .banner-container:nth-child(4) {
+        margin-right: 0px;
+        width: 100% !important;
+    }
+}
+
 @media only screen and (min-width: 320px) and (max-width: 500px) {
     #top-banner-container .banner-container {
         width: 49.7% !important;
         height: auto;
         margin: 0;
     }
+
 
     #top-banner-container .banner {
         width: 100%;
@@ -1089,14 +1159,20 @@ table {
         width: 100% !important;
     }
 
-    #logo-container {
-        width: 240px !important;
+    #desktop-logo {
+        width: 180px;
     }
 
-    #logo-container #desktop-logo {
-        width: 240px;
+    #positive-feedback {
+        top: 75px;
     }
 
+    #feedback-banner {
+        width: 130px;
+    }
+    #desktop-sup {
+        width: 270px;
+    }
 
     #customer-support-container #desktop-sup {
         display: none;
@@ -1360,48 +1436,19 @@ table {
     }
 }
 
-
-@media only screen and (min-width: 660px) and (max-width: 767px) {
+@media only screen and (min-width: 481px) and (max-width: 720px) {
     #customer-support-container #desktop-sup {
-        display: inline-block;
-    }
-
-    #customer-support-container {
-        margin-top: 35px;
-    }
-}
-
-@media only screen and (min-width: 320px) and (max-width: 660px) {
-    #customer-support-container #mobile-sup {
-        display: none !important;
-    }
-    #customer-support-container #desktop-sup {
-        display: none !important;
-    }
-    #customer-support-container {
-        display: none !important
-    }
-
-    #logo-container {
-        display: block;
-        width: 300px;
-        margin: 0 auto;
-    }
-
-    #visit-shop {
-        margin: 0 auto;
-        width: 254px;
-    }
-
-
-    #customer-support-container #mobile-sup2 {
         display: none;
     }
-
 }
 
-
 @media only screen and (min-width: 481px) and (max-width: 767px) {
+
+
+    #customer-support-container #mobile-sup {
+        display: inline-block;
+        margin-top: -10px;
+    }
 
     #brands-scroller {
         width: 100% !important;
@@ -1481,9 +1528,8 @@ table {
         width: 100%;
     }
 
-
-    #logo-container #desktop-logo {
-        width: 300px;
+    #feedback-banner {
+        width: 130px;
     }
 
     #top-banner-container .banner {
@@ -1769,12 +1815,11 @@ table {
         width: 100%;
     }
 
-    #desktop-logo {
-        width: 300px;
+    #feedback-banner {
+        width: 130px;
     }
-
-    #customer-support-container {
-        margin-top: 35px;
+    #desktop-sup {
+        width: 270px;
     }
     #top-banner-container .banner {
         width: 100%;
@@ -2148,6 +2193,5 @@ table {
 ::i-block-chrome, #logo-container {
     float: left;
 }
-
 
 
