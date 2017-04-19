@@ -341,7 +341,7 @@ table {
 #other-products-area {
     font-size: 0;
     border: solid 1px #e3e3e3;
-    /*overflow: hidden;*/
+    overflow: hidden;
     width: 1040px;
     margin: 10px 0 0 0;
 }
