@@ -121,6 +121,9 @@ table {
     clear: both;
 }
 
+#top-header .bottom {
+    margin-top: 20px;
+}
 
 #logo-container {
     display: inline-block;
