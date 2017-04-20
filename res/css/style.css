@@ -82,7 +82,7 @@ p.note {
     background-color: #333333 !important;
 }
 
-.banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
+.banner-container:nth-child(1):hover, .banner-container:nth-child(2):hover {
     outline: 1px solid #333333 !important;
 }
 
@@ -117,9 +117,6 @@ table {
     clear: both;
 }
 
-#top-header .bottom {
-    margin-top: 20px;
-}
 
 #logo-container {
     display: inline-block;
@@ -148,18 +145,10 @@ table {
 #top-banner-container {
     font-size:0;
     margin: 10px auto 10px auto;
-
 }
-
-#top-banner-border {
-    border-bottom: 5px solid #7c7c7c;
-    margin-bottom: 10px;
-}
-
 
 #top-banner-container .banner-container:nth-child(4) {
     margin-right: 0px;
-    width: 516px;
 }
 
 .banner-container {
@@ -167,7 +156,6 @@ table {
     height: auto;
     margin: 0 9px 0 0;
     float: left;
-    outline: 1px solid #e3e3e3;
 }
 
 .banner-container:nth-child(3){
@@ -175,7 +163,7 @@ table {
 }
 
 #visit-store-bar {
-    background: url("../img/bar-bg.png") repeat-x;
+    background: url("../img/sub-head-bg.png") repeat-x;
     height: 44px;
     position: relative;
 }
@@ -361,7 +349,7 @@ table {
 #other-products-area {
     font-size: 0;
     border: solid 1px #e3e3e3;
-    overflow: hidden;
+    /*overflow: hidden;*/
     width: 1040px;
     margin: 10px 0 0 0;
 }
@@ -1014,10 +1002,6 @@ table {
         margin-left: 140px;
     }
 
-    #desktop-logo {
-        width: 150px !important;
-    }
-
     #feedback-banner {
         width: 115px !important;
     }
@@ -1417,19 +1401,44 @@ table {
     }
 }
 
-@media only screen and (min-width: 481px) and (max-width: 720px) {
+
+@media only screen and (min-width: 660px) and (max-width: 767px) {
     #customer-support-container #desktop-sup {
-        display: none;
+        display: inline-block;
+    }
+
+    #customer-support-container {
+        margin-top: 35px;
     }
 }
 
-@media only screen and (min-width: 481px) and (max-width: 767px) {
-
-
+@media only screen and (min-width: 320px) and (max-width: 660px) {
     #customer-support-container #mobile-sup {
-        display: inline-block;
-        margin-top: -10px;
+        display: none !important;
     }
+    #customer-support-container #desktop-sup {
+        display: none !important;
+    }
+    #customer-support-container {
+        display: none !important
+    }
+
+    #logo-container {
+        display: block;
+        width: 300px;
+        margin: 0 auto;
+    }
+
+
+
+    #customer-support-container #mobile-sup2 {
+        display: none;
+    }
+
+}
+
+
+@media only screen and (min-width: 481px) and (max-width: 767px) {
 
     #brands-scroller {
         width: 100% !important;
