@@ -62,32 +62,35 @@ a:hover, a:active {
 p.note {
     margin-top: 5px;
     font-style: italic;
-    color: #050505;
+    color: #265090;
 }
 
 #product-images-container #title-area {
-    background: #050505;
+    background: #265090;
 }
 
 #content1 .left p span.emphasize {
-    color: #050505;
+    color: #265090;
 }
 
 .tab_container [id^="tab"]:checked + label {
-    box-shadow: inset 0 3px #050505 !important;
+    box-shadow: inset 0 3px #265090 !important;
 
 }
 
 .tab_container [id^="tab"]:checked + label img {
-    background-color: #050505 !important;
+    background-color: #265090 !important;
 }
 
 .banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
-    outline: 1px solid #050505;
+    outline: 1px solid #265090;
 }
 
 /* css change color for lisences EOL */
 
+#top-banner-container, #brands, #visit-shop {
+    display: none;
+}
 
 span.long-desc {
     font-size: 10px;
@@ -131,7 +134,7 @@ table {
     display: inline-block;
     float: right;
     vertical-align: middle;
-    margin-top: 45px;
+    margin-top: 95px;
     margin-right: 15px;
 }
 
@@ -185,6 +188,12 @@ table {
 #support-tab {
     width: 100%;
     height: 470px;
+}
+
+#visit-store-bar {
+    background: url("../img/bar-bg.png") repeat-x;
+    height: 44px;
+    position: relative;
 }
 
 /* End of Objects */
@@ -1754,11 +1763,11 @@ table {
     }
 
     #desktop-logo {
-        width: 300px;
+        width: 450px;
     }
 
     #customer-support-container {
-        margin-top: 35px;
+        margin-top: 55px;
     }
     #top-banner-container .banner {
         width: 100%;
