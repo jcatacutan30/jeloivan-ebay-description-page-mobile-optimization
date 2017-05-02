@@ -4,9 +4,9 @@
     "STORE_CODE": "ecell",
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
-    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/HC-F-CCASE",
+    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/HC-CCASE-MONTAGE",
     "MAIN_BANNER": "http://www.elcellonline.com/ebaytemplates/_constants/img",
-    "TEMPLATE_CODE": "HC-F-CCASE",
+    "TEMPLATE_CODE": "HC-CCASE-MONTAGE",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
 
