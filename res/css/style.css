@@ -165,6 +165,9 @@ table {
     float: left;
 }
 
+#brands {
+    display:none;
+}
 
 #body-content {
     margin-top:10px
@@ -354,8 +357,8 @@ table {
     font-size: 0;
     border: solid 1px #e3e3e3;
     overflow: hidden;
-    width: 1040px;
-    margin: 10px 0 0 0;
+    width: 1043px;
+    margin: 10px 0 10px 0;
 }
 
 #other-products-area h1 {
@@ -399,7 +402,7 @@ table {
 }
 
 #detail-text-area {
-    width: 1041px;
+    width: 1043px;
     border-bottom: 1px solid #e3e3e3;
     border-left: 1px solid #e3e3e3;
     border-right: 1px solid #e3e3e3;
@@ -1794,6 +1797,7 @@ table {
         margin-bottom: 2px;
     }
     */
+
 
     #brands #brands-label {
         display:none;
