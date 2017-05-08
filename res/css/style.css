@@ -165,7 +165,7 @@ table {
     float: left;
 }
 
-#brands {
+.banner-container:nth-child(3){
     display:none;
 }
 
@@ -205,7 +205,7 @@ table {
 /* End of Objects */
 
 #brands {
-    margin-bottom: 10px;
+    display: none;
 }
 
 #brands h1 {
@@ -695,6 +695,14 @@ table {
 
 
 
+@media only screen and (min-width: 481px) and (max-width: 1024px) {
+
+    #top-banner-container .banner-container:nth-child(4) {
+        margin-right: 0px;
+        width: 49.3%;
+    }
+
+}
 
 
 
@@ -983,7 +991,16 @@ table {
     }
 }
 
-@media only screen and (min-width: 320px) and (max-width: 500px) {
+
+@media only screen and (min-width: 56px) and (max-width: 550px) {
+
+    #top-banner-container .banner-container:nth-child(4) {
+        margin-right: 0px;
+        width: 100% !important;
+    }
+}
+
+@media only screen and (min-width: 56px) and (max-width: 500px) {
     #top-banner-container .banner-container {
         width: 49.7% !important;
         height: auto;
@@ -1004,22 +1021,22 @@ table {
     }
 }
 
-@media only screen and (min-width: 320px) and (max-width: 320px) {
+@media only screen and (min-width: 56px) and (max-width: 320px) {
     #controls4 {
         margin-right: 20px;
     }
 }
 
-@media only screen and (min-width: 320px) and (max-width: 400px) {
+@media only screen and (min-width: 56px) and (max-width: 400px) {
 
     #top-banner-container .banner-container {
-        width: 49.66% !important;
+        width: 49.62% !important;
         height: auto;
         margin: 0;
     }
 }
 
-@media only screen and (min-width: 320px) and (max-width: 346px) {
+@media only screen and (min-width: 56px) and (max-width: 346px) {
 
     #other-products-area #other-products-row2 img {
         width: 100% !important;
@@ -1077,7 +1094,7 @@ table {
     }
 }
 
-@media only screen and (min-width: 320px) and (max-width: 480px){
+@media only screen and (min-width: 56px) and (max-width: 480px){
 
     .wrapper {
         width: 100%;
@@ -1333,7 +1350,7 @@ table {
 /* 2nd media query */
 
 
-@media only screen and (min-width: 320px) and (max-width: 360px) {
+@media only screen and (min-width: 56px) and (max-width: 360px) {
     #controls4 {
         width: 35%;
         height: 50px;
@@ -1343,7 +1360,7 @@ table {
     }
 }
 
-@media only screen and (min-width: 360px) and (max-width: 420px) {
+@media only screen and (min-width: 56px) and (max-width: 420px) {
     #controls4 {
         width: 28%;
         height: 50px;
@@ -1353,7 +1370,7 @@ table {
     }
 }
 
-@media only screen and (min-width: 420px) and (max-width: 440px) {
+@media only screen and (min-width: 56px) and (max-width: 440px) {
     #controls4 {
         width: 25%;
         height: 50px;
@@ -1374,7 +1391,7 @@ table {
     }
 }
 
-@media only screen and (min-width: 320px) and (max-width: 660px) {
+@media only screen and (min-width: 56px) and (max-width: 660px) {
     #customer-support-container #mobile-sup {
         display: none !important;
     }
