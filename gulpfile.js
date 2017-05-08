@@ -31,7 +31,7 @@ var getOutputPath = function (countryCode){
     if (isPreview)
         return previewDir;
 
-    return path.join(buildDir, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, 'ECELLUSA-' + countryCode.toUpperCase());
+    return path.join(buildDir, storeSettings.STORE_CODE, storeSettings.TEMPLATE_CODE, 'HCD-' + countryCode.toUpperCase());
 };
 
 var getHtmlBuildTemplate = function (countryCode) {
