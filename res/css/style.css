@@ -62,28 +62,28 @@ a:hover, a:active {
 p.note {
     margin-top: 5px;
     font-style: italic;
-    color: #083167;
+    color: #74747d;
 }
 
 #product-images-container #title-area {
-    background: #083167;
+    background: #74747d;
 }
 
 #content1 .left p span.emphasize {
-    color: #083167;
+    color: #74747d;
 }
 
 .tab_container [id^="tab"]:checked + label {
-    box-shadow: inset 0 3px #083167 !important;
+    box-shadow: inset 0 3px #74747d !important;
 
 }
 
 .tab_container [id^="tab"]:checked + label img {
-    background-color: #083167 !important;
+    background-color: #74747d !important;
 }
 
 .banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
-    outline: 1px solid #083167;
+    outline: 1px solid #74747d;
 }
 
 /* css change color for lisences EOL */
