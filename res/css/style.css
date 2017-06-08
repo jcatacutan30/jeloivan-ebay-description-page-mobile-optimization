@@ -87,7 +87,6 @@ p.note {
 }
 
 /* css change color for lisences EOL */
-
 span.long-desc {
     font-size: 10px;
 }
@@ -135,11 +134,11 @@ table {
 }
 
 #customer-support-container #mobile-sup {
-    display:none;
+    display:none !important;
 }
 
 #customer-support-container #mobile-sup2 {
-    display:none;
+    display:none !important;
 }
 
 #top-banner-container {
@@ -697,9 +696,6 @@ table {
         margin-bottom: 10px;
     }
 
-    #logo-container #desktop-logo {
-        width: 97% !important;
-    }
 }
 
 
@@ -1358,7 +1354,7 @@ table {
     }
 }
 
-@media only screen and (min-width: 320px) and (max-width: 660px) {
+@media only screen and (min-width: 56px) and (max-width: 660px) {
     #customer-support-container #mobile-sup {
         display: none !important;
     }
@@ -2131,6 +2127,4 @@ table {
 ::i-block-chrome, #logo-container {
     float: left;
 }
-
-
 
