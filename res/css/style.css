@@ -44,6 +44,23 @@ q:before, q:after {
     content: none;
 }
 
+/*.show-always {
+    border-bottom: 1px solid #e3e3e3;
+    width: 95%;
+    margin: 0 auto;
+    margin-bottom: 30px;
+}*/
+
+.titles {
+    font-family: "Source Sans Pro", sans-serif !important;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: italic;
+    color: #777777;
+}
+
 /* Don't kill focus outline for keyboard users: http://24ways.org/2009/dont-lose-your-focus */
 
 ::-webkit-scrollbar {
@@ -62,28 +79,28 @@ a:hover, a:active {
 p.note {
     margin-top: 5px;
     font-style: italic;
-    color: #b4a6bd;
+    color: #000c18;
 }
 
 #product-images-container #title-area {
-    background: #b4a6bd;
+    background: #000c18;
 }
 
 #content1 .left p span.emphasize {
-    color: #b4a6bd;
+    color: #000c18;
 }
 
 .tab_container [id^="tab"]:checked + label {
-    box-shadow: inset 0 3px #b4a6bd !important;
+    box-shadow: inset 0 3px #000c18 !important;
 
 }
 
 .tab_container [id^="tab"]:checked + label img {
-    background-color: #b4a6bd !important;
+    background-color: #000c18 !important;
 }
 
 .banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
-    outline: 1px solid #b4a6bd;
+    outline: 1px solid #000c18;
 }
 
 /* css change color for lisences EOL */
@@ -106,8 +123,14 @@ table {
     display: block;
 }
 
+#other-products-content > h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
 .other-products-wrapper {
-    width: 1118px;
+    /*width: 1118px;*/
+    width: 1040px;
     margin: 0 auto;
     display: block;
 }
@@ -121,7 +144,31 @@ table {
     display: inline-block;
 }
 
-#logo-container #mobile-logo {
+#logo-cont {
+    text-align: center;
+}
+
+#logo-cont > img {
+    margin: 0 10px;
+}
+
+.desktop-display > img:nth-child(1) {
+    width: 20%;
+}
+
+.desktop-display > img:nth-child(2) {
+    width: 7%;
+}
+
+.desktop-display > img:nth-child(3) {
+    width: 35%;
+}
+
+.desktop-display > img:nth-child(4) {
+    width: 25%;
+}
+
+.mobile-display {
     display:none;
 }
 
@@ -159,7 +206,8 @@ table {
 
 
 #body-content {
-    margin-top:10px
+    /*margin-top:10px*/
+    margin-bottom: 40px;
 }
 
 /* Objects */
@@ -186,6 +234,12 @@ table {
 }
 
 /* End of Objects */
+
+.brands-title.titles {
+    background: #f1f1f1;
+    padding: 10px 0 10px 0;
+    margin-top: 15px;
+}
 
 #brands {
     margin-bottom: 10px;
@@ -227,18 +281,20 @@ table {
 
 #product-images-area #thumbnail-images-area {
     width: 236px;
-    height: 580px;
+    /*height: 580px;*/
+    height: 636px;
     border-right: 1px solid #e3e3e3;
-    padding-right: 35px;
+    /*padding-right: 35px;*/
     display: inline-block;
     vertical-align: top;
     padding-top: 20px;
 }
 
 #product-images-area #product-images {
-    width: 920px;
+    /*width: 920px;*/
     margin: 0 auto;
-    margin-bottom: 66px;
+    /*margin-bottom: 66px;*/
+    margin-bottom: 35px;
 }
 
 #thumbnail-images-area .thumbnail-container {
@@ -268,20 +324,20 @@ table {
 }
 
 .sprite-designs-text, .sprite-features-text {
-    background-image: url("../img/arrow-sprite.png");
-    background-repeat: no-repeat;
+    /*background-image: url("../img/arrow-sprite.png");
+    background-repeat: no-repeat;*/
     /* width: 50px; */
     /* height: 50px; */
     display: block;
     margin: auto;
 }
 
-.sprite-designs-text {
+/*.sprite-designs-text {
     background-position: -72px -41px;
     width: 90px;
     height: 22px;
     margin-bottom: 8px;
-}
+}*/
 
 .sprite-features-text {
     background-position: -72px -10px;
@@ -316,7 +372,7 @@ table {
     text-align: center;
     position: relative;
     overflow: hidden;
-    margin-left: 15px;
+    /*margin-left: 15px;*/
 }
 
 #product-images-area #main-product-image #main-image {
@@ -324,7 +380,7 @@ table {
     height: 600px;
     display: inline-block;
     position: relative;
-    margin-left: 50px;
+    /*margin-left: 50px;*/
 }
 
 #product-images-area #main-product-image2 #main-image2 {
@@ -332,13 +388,13 @@ table {
     height: 600px;
     display: inline-block;
     position: relative;
-    margin-left: 50px;
+    /*margin-left: 50px;*/
 }
 
 
 #other-products-area {
     font-size: 0;
-    border: solid 1px #e3e3e3;
+    /*border: solid 1px #e3e3e3;*/
     /*overflow: hidden;*/
     width: 1040px;
     margin: 10px 0 0 0;
@@ -404,6 +460,11 @@ table {
     background-color: #777777;
 }
 
+.description-info {
+    padding: 0 20px 30px 20px;
+    border-bottom: 1px solid #e3e3e3;
+}
+
 #description-info > .divider-border:nth-child(2) {
     display: block !important;
     border-bottom: 1px solid #e3e3e3;
@@ -413,52 +474,55 @@ table {
     margin-top: 20px;
 }
 
-#content1 .left {
+.description-info .left {
     display: inline-block;
     margin-top: 20px;
     margin-bottom: 26px;
 
 }
-#content1 .left p {
+.description-info .left p {
     font-size: 14px;
     color: #545454;
     font-family: "Source Sans Pro", sans-serif;
     line-height: 22px;
-    margin: 22px 26px 0px 24px;
+    margin: 22px 26px 0px 0px;
 }
-#content1 .left p:first-child {
+.description-info .left p:first-child {
     margin-top:0px;
 }
-#content1 .left p span.desc-emphasize {
+.description-info p > .emphasize {
     font-style: italic;
     font-weight: bold;
 }
-#content1 .right {
+.description-info .right {
     vertical-align: top;
-    margin: 18px auto 25px 10px;
+    margin: 18px auto 25px 0px;
+    border-top: 1px solid #e3e3e3;
 }
-#content1 .desc-details {
-    margin-left: 28px;
+.description-info .desc-details {
+    margin-left: 0;
     font-family: "Source Sans Pro", sans-serif;
     font-size: 14px;
     color: #545454;
-    width: 30.4%;
+    /*width: 30.4%;*/
+    width: calc(100% / 3);
     margin-bottom: 20px;
+    padding: 0 20px 0 0;
     display: inline-block;
     float: left;
-    border-right: 1px solid #e3e3e3;
+    /*border-right: 1px solid #e3e3e3;*/
 }
 
-#content1 .desc-details:nth-child(5) {
+.description-info .desc-details:nth-child(5) {
     border-right: none;
 }
 
-#content1 .right ul {
+.description-info .right ul {
     list-style-image: url("../img/check.png");
     margin-left: 22px;
     font-style: italic;
 }
-#content1 .right h3 {
+.description-info .right h3 {
     font-size: 17px;
     font-weight: bold;
     font-style: italic;
@@ -471,10 +535,11 @@ table {
     color: #555555;
     font-family: "Source Sans Pro", sans-serif;
     font-size: 14px;
-    min-height: 448px;
-    padding: 0 65px;
+    /*min-height: 448px;
+    padding: 0 65px;*/
     margin: 0;
-    margin: 47px auto 33px;
+    margin: 47px 20px 15px 20px;
+    text-align: justify;
 }
 
 #company-info #company-headcase {
@@ -505,9 +570,30 @@ table {
     font-size: 15px;
     font-family: "Source Sans Pro", sans-serif;
     line-height: 20px;
-    padding-top: 20px;
-    margin-bottom: 40px;
+    padding: 5px 5px 0;
+    margin: 60px 0 40px 0;
     clear: both;
+    background: #000c18;
+}
+#footer > div {
+    display: inline-block;
+}
+#footer > div:first-child {
+    padding: 0 15px 0 0;
+}
+#footer > div:first-child > img {
+    width: 80px;
+    vertical-align: middle;
+}
+#footer > div > p {
+    font-size: 23px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+}
+#footer > div > p > span.emphasize {
+    font-weight: 900;
+    color: #f1f2c6;
 }
 
 #object-footer {
@@ -603,7 +689,7 @@ table {
 
 /* FOR TABS - company and support tab */
 
-@media only screen and (min-width: 680px) and (max-width: 1024px) {
+/*@media only screen and (min-width: 680px) and (max-width: 1024px) {
 
     #support-tab {
         height: 800px;
@@ -674,7 +760,7 @@ table {
         width: 100%;
     }
 
-}
+}*/
 
 
 
@@ -772,7 +858,7 @@ table {
     }
 
     #product-images-area {
-        border: none;
+        border-bottom: 1px solid #e3e3e3;
     }
 
     #product-images-area #thumbnail-images-area {
@@ -1035,6 +1121,12 @@ table {
 
 /* 3rd slider for brands banner ********************************/
 
+@media only screen and (min-width: 511px) and (max-width: 580px) {
+    #footer > div > p {
+        font-size: 18px;
+    }
+}
+
 @media only screen and (min-width: 56px) and (max-width: 510px) {
 
     #cc-slider, #cc-slider1 {
@@ -1054,6 +1146,27 @@ table {
     }
     #slide176:checked ~ #controls2 label:nth-child(1) {
         display: none !important;
+    }
+
+    #logo-cont > img {
+        margin: 0 4px;
+    }
+    .desktop-display > img:nth-child(1) {
+        width: 18%;
+    }
+    .desktop-display > img:nth-child(4) {
+        width: 22%;
+    }
+
+    #product-images-container h1 {
+        font-size: 12px;
+    }
+
+    #footer > div:first-child > img {
+        width: 60px;
+    }
+    #footer > div > p {
+        font-size: 15px;
     }
 }
 
@@ -1135,7 +1248,9 @@ table {
     }
 
     #product-images-area {
-        border: none;
+        border-bottom: 1px solid #e3e3e3;
+        padding-top: 15px;
+        padding-bottom: 15px;
     }
 
     #product-images-area #thumbnail-images-area {
@@ -1194,11 +1309,6 @@ table {
         width: 100%;
         margin: 0 auto;
         padding: 0;
-    }
-
-    #product-images-area {
-        padding-top: 15px;
-        padding-bottom: 15px;
     }
 
     .bottom-border {
@@ -1303,7 +1413,7 @@ table {
 
     #footer {
         width: 100%;
-        margin: 0 auto;
+        margin: 0 auto 15px;
     }
 
 }
@@ -1352,6 +1462,19 @@ table {
     #customer-support-container {
         margin-top: 35px;
     }
+
+    /*.desktop-display > img:nth-child(1) {
+        width: 17%;
+    }
+    .desktop-display > img:nth-child(2) {
+        width: 6%;
+    }
+    .desktop-display > img:nth-child(3) {
+        width: 30%;
+    }
+    .desktop-display > img:nth-child(4) {
+        width: 20%;
+    }*/
 }
 
 @media only screen and (min-width: 56px) and (max-width: 660px) {
@@ -1379,11 +1502,40 @@ table {
 
 }
 
+@media only screen and (min-width: 56px) and (max-width: 767px) {
+    .description-info .desc-details:last-child {
+        border-bottom: 0;
+    }
+    .description-info .desc-details {
+        display: block;
+        width: auto;
+        float: none;
+        border-bottom: 1px solid #e3e3e3;
+        padding-bottom: 20px;
+    }
+    .description-info {
+        padding: 0 20px 0 20px;
+    }
+}
+
 
 @media only screen and (min-width: 481px) and (max-width: 767px) {
 
     #brands-scroller {
         width: 100% !important;
+    }
+
+    .desktop-display > img:nth-child(1) {
+        width: 17%;
+    }
+    .desktop-display > img:nth-child(2) {
+        width: 6%;
+    }
+    .desktop-display > img:nth-child(3) {
+        width: 30%;
+    }
+    .desktop-display > img:nth-child(4) {
+        width: 20%;
     }
 
 }
@@ -1509,7 +1661,9 @@ table {
     }
 
     #product-images-area {
-        border: none;
+        border-bottom: 1px solid #e3e3e3;
+        padding-top: 15px;
+        padding-bottom: 15px;
     }
 
     #product-images-area #thumbnail-images-area {
@@ -1569,11 +1723,6 @@ table {
         width: 100%;
         margin: 0 auto;
         padding: 0;
-    }
-
-    #product-images-area {
-        padding-top: 15px;
-        padding-bottom: 15px;
     }
 
     .bottom-border {
@@ -1669,6 +1818,19 @@ table {
 
     #company-info, #copyright-info {
         min-height: 0px;
+    }
+
+    .desktop-display > img:nth-child(1) {
+        width: 17%;
+    }
+    .desktop-display > img:nth-child(2) {
+        width: 6%;
+    }
+    .desktop-display > img:nth-child(3) {
+        width: 30%;
+    }
+    .desktop-display > img:nth-child(4) {
+        width: 20%;
     }
 
 }
@@ -1876,7 +2038,7 @@ table {
         border-bottom: 1px solid #e3e3e3;
         width: 95%;
         margin: 0 auto;
-        margin-bottom: 10px;
+        margin-bottom: 30px;
     }
 
     #cc-slider3 {

@@ -75,7 +75,8 @@ label {
 }
 
 #content5, #content6 {
-	width: 670px;
+  /*width: 670px;*/
+	width: 730px;
 	float: right;
 }
 
@@ -92,6 +93,7 @@ label {
 	width: 100%;
 	height: auto;
 	background: none !important;
+  margin-bottom: 50px;
 }
 /* animation
 .tab_container .tab-content p,

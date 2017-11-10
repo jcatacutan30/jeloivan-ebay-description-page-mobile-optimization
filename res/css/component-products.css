@@ -30,6 +30,88 @@
 	display: none;
 }
 
+#other-products-row2 a:nth-child(1) img {
+    /*width: 346px;
+    height: 187px;*/
+    width: 280px;
+    height: 163px;
+    border-left: solid 1px #e3e3e3;
+    border-bottom: solid 1px #e3e3e3;
+    border-top: solid 1px #e3e3e3;
+    border-right: solid 1px #e3e3e3;
+    margin-left: -3px;
+}
+
+#other-products-row2 a:nth-child(2) img {
+    /*width: 343px;
+    height: 187px;*/
+    width: 280px;
+    height: 163px;
+    margin-left: -3.1px;
+    border-bottom: solid 1px #e3e3e3;
+    border-top: solid 1px #e3e3e3;
+}
+
+#other-products-row2 a:nth-child(3) img {
+	width: 280px;
+    height: 163px;
+    border-right: 0px;
+    margin-left: -3.1px;
+    border-right: solid 1px #e3e3e3;
+    border-bottom: solid 1px #e3e3e3;
+    border-top: solid 1px #e3e3e3;
+    border-left: solid 1px #e3e3e3;
+}
+
+#other-products-row2 {
+	margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #e3e3e3;
+}
+
+@media only screen and (max-width: 1024px) and (min-width: 56px) {
+#other-products-row2 a:nth-child(1) img {
+    border: solid 1px #e3e3e3;
+    margin-left: 0;
+}
+
+
+#controls4 {
+	position: static !important;
+}
+}
+
+@media only screen and (max-width: 767px) and (min-width: 56px) {
+.bottom-border {
+	margin-top: 10px;
+}
+}
+@media only screen and (max-width: 440px) and (min-width: 320px) {
+#controls4 {
+	position: absolute !important;
+}
+}
+@media only screen and (max-width: 320px) and (min-width: 56px) {
+
+#other-products-row2 a:nth-child(1) img {
+    width: 100%;
+}
+
+}
+
+@media only screen and (max-width: 700px) and (min-width: 520px) {
+
+#cc-slider {
+    display: none !important;
+}
+
+#cc-slider1 {
+    display: block !important;
+}
+#cc-slider1 {
+    width: 100% !important;
+}
+}
 #slide51:checked ~ #cc-slides3 .inner { margin-left:0; }
 #slide52:checked ~ #cc-slides3 .inner { margin-left:-100%; }
 #slide53:checked ~ #cc-slides3 .inner { margin-left:-200%; }
@@ -52,27 +134,29 @@
 ::i-block-chrome, #slide58:checked ~ #cc-slides3 .inner { margin-left:-800%; }
 
 
-#slide101:checked ~ #cc-slides4 .inner { margin-left:0; }
-#slide102:checked ~ #cc-slides4 .inner { margin-left:-100%; }
-#slide103:checked ~ #cc-slides4 .inner { margin-left:-200%; }
-#slide104:checked ~ #cc-slides4 .inner { margin-left:-300%; }
-#slide105:checked ~ #cc-slides4 .inner { margin-left:-400%; }
-#slide106:checked ~ #cc-slides4 .inner { margin-left:-500%; }
-#slide107:checked ~ #cc-slides4 .inner { margin-left:-600%; }
-#slide108:checked ~ #cc-slides4 .inner { margin-left:-700%; }
-#slide109:checked ~ #cc-slides4 .inner { margin-left:-800%; }
-#slide110:checked ~ #cc-slides4 .inner { margin-left:-900%; }
-#slide111:checked ~ #cc-slides4 .inner { margin-left:-1000%; }
-#slide112:checked ~ #cc-slides4 .inner { margin-left:-1100%; }
-#slide113:checked ~ #cc-slides4 .inner { margin-left:-1200%; }
-#slide114:checked ~ #cc-slides4 .inner { margin-left:-1300%; }
-#slide115:checked ~ #cc-slides4 .inner { margin-left:-1400%; }
-#slide116:checked ~ #cc-slides4 .inner { margin-left:-1500%; }
-#slide117:checked ~ #cc-slides4 .inner { margin-left:-1600%; }
-#slide118:checked ~ #cc-slides4 .inner { margin-left:-1700%; }
-#slide119:checked ~ #cc-slides4 .inner { margin-left:-1800%; }
-#slide120:checked ~ #cc-slides4 .inner { margin-left:-1900%; }
-#slide121:checked ~ #cc-slides4 .inner { margin-left:-2000%; }
+#slide1001:checked ~ #cc-slides4 .inner { margin-left:0; }
+#slide1002:checked ~ #cc-slides4 .inner { margin-left:-100%; }
+#slide1003:checked ~ #cc-slides4 .inner { margin-left:-200%; }
+#slide1004:checked ~ #cc-slides4 .inner { margin-left:-300%; }
+#slide1005:checked ~ #cc-slides4 .inner { margin-left:-400%; }
+#slide1006:checked ~ #cc-slides4 .inner { margin-left:-500%; }
+#slide1007:checked ~ #cc-slides4 .inner { margin-left:-600%; }
+#slide1008:checked ~ #cc-slides4 .inner { margin-left:-700%; }
+#slide1009:checked ~ #cc-slides4 .inner { margin-left:-800%; }
+#slide1010:checked ~ #cc-slides4 .inner { margin-left:-900%; }
+#slide1011:checked ~ #cc-slides4 .inner { margin-left:-1000%; }
+#slide1012:checked ~ #cc-slides4 .inner { margin-left:-1100%; }
+#slide1013:checked ~ #cc-slides4 .inner { margin-left:-1200%; }
+#slide1014:checked ~ #cc-slides4 .inner { margin-left:-1300%; }
+#slide1015:checked ~ #cc-slides4 .inner { margin-left:-1400%; }
+#slide1016:checked ~ #cc-slides4 .inner { margin-left:-1500%; }
+#slide1017:checked ~ #cc-slides4 .inner { margin-left:-1600%; }
+#slide1018:checked ~ #cc-slides4 .inner { margin-left:-1700%; }
+#slide1019:checked ~ #cc-slides4 .inner { margin-left:-1800%; }
+#slide1020:checked ~ #cc-slides4 .inner { margin-left:-1900%; }
+#slide1021:checked ~ #cc-slides4 .inner { margin-left:-2000%; }
+#slide1022:checked ~ #cc-slides4 .inner { margin-left:-2100%; }
+#slide1023:checked ~ #cc-slides4 .inner { margin-left:-2200%; }
 
 
 #overflow {
@@ -90,7 +174,7 @@
 }
 
 #cc-slides4 .inner {
-	width: 2000%;
+	width: 2200%;
 	line-height: 0;
 }
 
@@ -100,7 +184,7 @@
 }
 
 #cc-slides4 article {
-	width: 5%;
+	width: 4.545%;
 	float: left;
 }
 
@@ -166,8 +250,9 @@
 #slide54:checked ~ #controls3 label:nth-child(5),
 #slide55:checked ~ #controls3 label:nth-child(6),
 #slide56:checked ~ #controls3 label:nth-child(7),
-#slide57:checked ~ #controls3 label:nth-child(1) {
-	background: url('../img/arrow-right.png') no-repeat;
+#slide57:checked ~ #controls3 label:nth-child(8), 
+#slide58:checked ~ #controls3 label:nth-child(1) {
+	background: url('../img/arrows-sprite.png') no-repeat;
 	float: right;
     margin: -60px 0 0 0;
 	display: block;
@@ -180,14 +265,15 @@
 }
 
 
-#slide51:checked ~ #controls3 label:nth-child(7),
+#slide51:checked ~ #controls3 label:nth-child(8),
 #slide52:checked ~ #controls3 label:nth-child(1),
 #slide53:checked ~ #controls3 label:nth-child(2),
 #slide54:checked ~ #controls3 label:nth-child(3),
 #slide55:checked ~ #controls3 label:nth-child(4),
 #slide56:checked ~ #controls3 label:nth-child(5),
-#slide57:checked ~ #controls3 label:nth-child(6) {
-	background: url('../img/arrow-left.png') no-repeat;
+#slide57:checked ~ #controls3 label:nth-child(6), 
+#slide58:checked ~ #controls3 label:nth-child(7) {
+	background: url('../img/arrows-sprite.png') no-repeat;
 	float: left;
     margin: -60 0 0 0;
 	display: block;
@@ -199,27 +285,29 @@
 	z-index: 1;
 }
 
-#slide101:checked ~ #controls4 label:nth-child(2), 
-#slide102:checked ~ #controls4 label:nth-child(3), 
-#slide103:checked ~ #controls4 label:nth-child(4), 
-#slide104:checked ~ #controls4 label:nth-child(5),
-#slide105:checked ~ #controls4 label:nth-child(6),
-#slide106:checked ~ #controls4 label:nth-child(7),
-#slide107:checked ~ #controls4 label:nth-child(8),
-#slide108:checked ~ #controls4 label:nth-child(9),
-#slide109:checked ~ #controls4 label:nth-child(10),
-#slide110:checked ~ #controls4 label:nth-child(11),
-#slide111:checked ~ #controls4 label:nth-child(12),
-#slide112:checked ~ #controls4 label:nth-child(13),
-#slide113:checked ~ #controls4 label:nth-child(14),
-#slide114:checked ~ #controls4 label:nth-child(15),
-#slide115:checked ~ #controls4 label:nth-child(16),
-#slide116:checked ~ #controls4 label:nth-child(17),
-#slide117:checked ~ #controls4 label:nth-child(18),
-#slide118:checked ~ #controls4 label:nth-child(19),
-#slide119:checked ~ #controls4 label:nth-child(20),
-#slide120:checked ~ #controls4 label:nth-child(21), 
-#slide121:checked ~ #controls4 label:nth-child(1) {
+#slide1001:checked ~ #controls4 label:nth-child(2), 
+#slide1002:checked ~ #controls4 label:nth-child(3), 
+#slide1003:checked ~ #controls4 label:nth-child(4), 
+#slide1004:checked ~ #controls4 label:nth-child(5),
+#slide1005:checked ~ #controls4 label:nth-child(6),
+#slide1006:checked ~ #controls4 label:nth-child(7),
+#slide1007:checked ~ #controls4 label:nth-child(8),
+#slide1008:checked ~ #controls4 label:nth-child(9),
+#slide1009:checked ~ #controls4 label:nth-child(10),
+#slide1010:checked ~ #controls4 label:nth-child(11),
+#slide1011:checked ~ #controls4 label:nth-child(12),
+#slide1012:checked ~ #controls4 label:nth-child(13),
+#slide1013:checked ~ #controls4 label:nth-child(14),
+#slide1014:checked ~ #controls4 label:nth-child(15),
+#slide1015:checked ~ #controls4 label:nth-child(16),
+#slide1016:checked ~ #controls4 label:nth-child(17),
+#slide1017:checked ~ #controls4 label:nth-child(18),
+#slide1018:checked ~ #controls4 label:nth-child(19),
+#slide1019:checked ~ #controls4 label:nth-child(20),
+#slide1020:checked ~ #controls4 label:nth-child(21), 
+#slide1021:checked ~ #controls4 label:nth-child(22),
+#slide1022:checked ~ #controls4 label:nth-child(23), 
+#slide1023:checked ~ #controls4 label:nth-child(1) {
 	background: url('../img/arrow-right.png') no-repeat;
 	float: right;
 	display: block;
@@ -233,27 +321,29 @@
 }
 
 
-#slide101:checked ~ #controls4 label:nth-child(21),
-#slide102:checked ~ #controls4 label:nth-child(1),
-#slide103:checked ~ #controls4 label:nth-child(2),
-#slide104:checked ~ #controls4 label:nth-child(3), 
-#slide105:checked ~ #controls4 label:nth-child(4), 
-#slide106:checked ~ #controls4 label:nth-child(5), 
-#slide107:checked ~ #controls4 label:nth-child(6), 
-#slide108:checked ~ #controls4 label:nth-child(7), 
-#slide109:checked ~ #controls4 label:nth-child(8), 
-#slide110:checked ~ #controls4 label:nth-child(9), 
-#slide111:checked ~ #controls4 label:nth-child(10), 
-#slide112:checked ~ #controls4 label:nth-child(11), 
-#slide113:checked ~ #controls4 label:nth-child(12), 
-#slide114:checked ~ #controls4 label:nth-child(13), 
-#slide115:checked ~ #controls4 label:nth-child(14), 
-#slide116:checked ~ #controls4 label:nth-child(15), 
-#slide117:checked ~ #controls4 label:nth-child(16), 
-#slide118:checked ~ #controls4 label:nth-child(17), 
-#slide119:checked ~ #controls4 label:nth-child(18), 
-#slide120:checked ~ #controls4 label:nth-child(19),
-#slide121:checked ~ #controls4 label:nth-child(20) {
+#slide1001:checked ~ #controls4 label:nth-child(23),
+#slide1002:checked ~ #controls4 label:nth-child(1),
+#slide1003:checked ~ #controls4 label:nth-child(2),
+#slide1004:checked ~ #controls4 label:nth-child(3), 
+#slide1005:checked ~ #controls4 label:nth-child(4), 
+#slide1006:checked ~ #controls4 label:nth-child(5), 
+#slide1007:checked ~ #controls4 label:nth-child(6), 
+#slide1008:checked ~ #controls4 label:nth-child(7), 
+#slide1009:checked ~ #controls4 label:nth-child(8), 
+#slide1010:checked ~ #controls4 label:nth-child(9), 
+#slide1011:checked ~ #controls4 label:nth-child(10), 
+#slide1012:checked ~ #controls4 label:nth-child(11), 
+#slide1013:checked ~ #controls4 label:nth-child(12), 
+#slide1014:checked ~ #controls4 label:nth-child(13), 
+#slide1015:checked ~ #controls4 label:nth-child(14), 
+#slide1016:checked ~ #controls4 label:nth-child(15), 
+#slide1017:checked ~ #controls4 label:nth-child(16), 
+#slide1018:checked ~ #controls4 label:nth-child(17), 
+#slide1019:checked ~ #controls4 label:nth-child(18), 
+#slide1020:checked ~ #controls4 label:nth-child(19),
+#slide1021:checked ~ #controls4 label:nth-child(20), 
+#slide1022:checked ~ #controls4 label:nth-child(21), 
+#slide1023:checked ~ #controls4 label:nth-child(22) {
 	background: url('../img/arrow-left.png') no-repeat;
 	float: left;
 	display: block;
@@ -385,27 +475,27 @@
 	transition: all 1s ease-out 0.6s;
 }
 
-#slide101:checked ~ #cc-slides4 article:nth-child(1) .cctooltip,
-#slide102:checked ~ #cc-slides4 article:nth-child(2) .cctooltip,
-#slide103:checked ~ #cc-slides4 article:nth-child(3) .cctooltip,
-#slide104:checked ~ #cc-slides4 article:nth-child(4) .cctooltip,
-#slide105:checked ~ #cc-slides4 article:nth-child(5) .cctooltip, 
-#slide106:checked ~ #cc-slides4 article:nth-child(6) .cctooltip, 
-#slide107:checked ~ #cc-slides4 article:nth-child(7) .cctooltip, 
-#slide108:checked ~ #cc-slides4 article:nth-child(8) .cctooltip, 
-#slide109:checked ~ #cc-slides4 article:nth-child(9) .cctooltip, 
-#slide110:checked ~ #cc-slides4 article:nth-child(10) .cctooltip, 
-#slide111:checked ~ #cc-slides4 article:nth-child(11) .cctooltip, 
-#slide112:checked ~ #cc-slides4 article:nth-child(12) .cctooltip, 
-#slide113:checked ~ #cc-slides4 article:nth-child(13) .cctooltip, 
-#slide114:checked ~ #cc-slides4 article:nth-child(14) .cctooltip, 
-#slide115:checked ~ #cc-slides4 article:nth-child(15) .cctooltip, 
-#slide116:checked ~ #cc-slides4 article:nth-child(16) .cctooltip, 
-#slide117:checked ~ #cc-slides4 article:nth-child(17) .cctooltip, 
-#slide118:checked ~ #cc-slides4 article:nth-child(18) .cctooltip, 
-#slide119:checked ~ #cc-slides4 article:nth-child(19) .cctooltip, 
-#slide120:checked ~ #cc-slides4 article:nth-child(20) .cctooltip,
-#slide121:checked ~ #cc-slides4 article:nth-child(21) .cctooltip {
+#slide1001:checked ~ #cc-slides4 article:nth-child(1) .cctooltip,
+#slide1002:checked ~ #cc-slides4 article:nth-child(2) .cctooltip,
+#slide1003:checked ~ #cc-slides4 article:nth-child(3) .cctooltip,
+#slide1004:checked ~ #cc-slides4 article:nth-child(4) .cctooltip,
+#slide1005:checked ~ #cc-slides4 article:nth-child(5) .cctooltip, 
+#slide1006:checked ~ #cc-slides4 article:nth-child(6) .cctooltip, 
+#slide1007:checked ~ #cc-slides4 article:nth-child(7) .cctooltip, 
+#slide1008:checked ~ #cc-slides4 article:nth-child(8) .cctooltip, 
+#slide1009:checked ~ #cc-slides4 article:nth-child(9) .cctooltip, 
+#slide1010:checked ~ #cc-slides4 article:nth-child(10) .cctooltip, 
+#slide1011:checked ~ #cc-slides4 article:nth-child(11) .cctooltip, 
+#slide1012:checked ~ #cc-slides4 article:nth-child(12) .cctooltip, 
+#slide1013:checked ~ #cc-slides4 article:nth-child(13) .cctooltip, 
+#slide1014:checked ~ #cc-slides4 article:nth-child(14) .cctooltip, 
+#slide1015:checked ~ #cc-slides4 article:nth-child(15) .cctooltip, 
+#slide1016:checked ~ #cc-slides4 article:nth-child(16) .cctooltip, 
+#slide1017:checked ~ #cc-slides4 article:nth-child(17) .cctooltip, 
+#slide1018:checked ~ #cc-slides4 article:nth-child(18) .cctooltip, 
+#slide1019:checked ~ #cc-slides4 article:nth-child(19) .cctooltip, 
+#slide1020:checked ~ #cc-slides4 article:nth-child(20) .cctooltip,
+#slide1021:checked ~ #cc-slides4 article:nth-child(21) .cctooltip {
 	opacity: 1;
 	-webkit-transition: all 1s ease-out 0.6s;
 	-moz-transition: all 1s ease-out 0.6s;
@@ -414,3 +504,8 @@
 }
 
 
+@media only screen and (min-width : 768px) and (max-width : 1024px) {
+	#other-products-row2 {
+	    border-bottom: 0 solid #e3e3e3;
+	}
+}
