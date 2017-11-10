@@ -156,7 +156,7 @@ table {
     width: 20%;
 }
 
-.desktop-display > img:nth-child(2) {
+.desktop-display > .h-hcd > img {
     width: 7%;
 }
 
@@ -164,7 +164,7 @@ table {
     width: 35%;
 }
 
-.desktop-display > img:nth-child(4) {
+.desktop-display > .h-visit > img {
     width: 25%;
 }
 
@@ -1175,7 +1175,7 @@ table {
     .desktop-display > img:nth-child(1) {
         width: 18%;
     }
-    .desktop-display > img:nth-child(4) {
+    .desktop-display > .h-visit > img:nth-child(4) {
         width: 22%;
     }
 
@@ -1574,13 +1574,13 @@ table {
     .desktop-display > img:nth-child(1) {
         width: 17%;
     }
-    .desktop-display > img:nth-child(2) {
+    .desktop-display > .h-hcd > img:nth-child(2) {
         width: 6%;
     }
     .desktop-display > img:nth-child(3) {
         width: 30%;
     }
-    .desktop-display > img:nth-child(4) {
+    .desktop-display > .h-visit > img:nth-child(4) {
         width: 20%;
     }
 
@@ -1869,13 +1869,13 @@ table {
     .desktop-display > img:nth-child(1) {
         width: 17%;
     }
-    .desktop-display > img:nth-child(2) {
+    .desktop-display > .h-hcd > img:nth-child(2) {
         width: 6%;
     }
     .desktop-display > img:nth-child(3) {
         width: 30%;
     }
-    .desktop-display > img:nth-child(4) {
+    .desktop-display > .h-visit > img:nth-child(4) {
         width: 20%;
     }
 
