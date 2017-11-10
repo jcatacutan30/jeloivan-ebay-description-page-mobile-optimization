@@ -252,12 +252,15 @@
 #slide56:checked ~ #controls3 label:nth-child(7),
 #slide57:checked ~ #controls3 label:nth-child(8), 
 #slide58:checked ~ #controls3 label:nth-child(1) {
-	background: url('../img/arrows-sprite.png') no-repeat;
+	background-image: url('../img/arrows-sprite.png');
+	background-position: -32px 0px;
+	background-repeat: no-repeat;
+	background-color: transparent;
 	float: right;
     margin: -60px 0 0 0;
 	display: block;
 	box-shadow: none;
-    height: 34px;
+    height: 35px;
     width: 24px;
 	border:none;
 	position: relative;
@@ -273,12 +276,15 @@
 #slide56:checked ~ #controls3 label:nth-child(5),
 #slide57:checked ~ #controls3 label:nth-child(6), 
 #slide58:checked ~ #controls3 label:nth-child(7) {
-	background: url('../img/arrows-sprite.png') no-repeat;
+	background-image: url('../img/arrows-sprite.png');
+	background-position: -0px 0px;
+	background-repeat: no-repeat;
+	background-color: transparent;
 	float: left;
     margin: -60 0 0 0;
 	display: block;
 	box-shadow: none;
-    height: 34px;
+    height: 35px;
     width: 24px;
 	border:none;	
 	position: relative;
@@ -308,14 +314,17 @@
 #slide1021:checked ~ #controls4 label:nth-child(22),
 #slide1022:checked ~ #controls4 label:nth-child(23), 
 #slide1023:checked ~ #controls4 label:nth-child(1) {
-	background: url('../img/arrow-right.png') no-repeat;
-	float: right;
-	display: block;
-	box-shadow: none;
-    height: 34px;
+	background-image: url('../img/arrows-sprite.png');
+	background-position: -32px 0px;
+	background-repeat: no-repeat;
+	background-color: transparent;
+    float: right;
+    display: block;
+    box-shadow: none;
+    height: 35px;
     width: 24px;
-	border: none;
-	margin-right: 20px;
+    border: none;
+    margin-right: 20px;
 	position: relative;
 	z-index: 1;
 }
@@ -344,11 +353,14 @@
 #slide1021:checked ~ #controls4 label:nth-child(20), 
 #slide1022:checked ~ #controls4 label:nth-child(21), 
 #slide1023:checked ~ #controls4 label:nth-child(22) {
-	background: url('../img/arrow-left.png') no-repeat;
+	background-image: url('../img/arrows-sprite.png');
+	background-position: -0px 0px;
+	background-repeat: no-repeat;
+	background-color: transparent;
 	float: left;
 	display: block;
 	box-shadow: none;
-    height: 34px;
+    height: 35px;
     width: 24px;
 	border: none;	
 	margin-left: 20px;

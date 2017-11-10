@@ -487,14 +487,17 @@
 #slide38:checked ~ #controls label:nth-child(39), 
 #slide39:checked ~ #controls label:nth-child(40),
 #slide40:checked ~ #controls label:nth-child(1) {
-	background: url('../img/arrows-sprite.png') no-repeat;
+	background-image: url('../img/arrows-sprite.png');
+	background-position: -26px 0px;
+	background-repeat: no-repeat;
+	background-color: transparent;
 	float: right;
 	margin: 0 10px 0 0;
 	display: block;
     border-radius: 30px;
     /*background-color: #545454;*/
 	box-shadow: none;
-	height:30px;
+	height:35px;
 	width:30px;
 	border-bottom: none;
 	border-right: none;
@@ -541,14 +544,17 @@
 #slide38:checked ~ #controls label:nth-child(37),
 #slide39:checked ~ #controls label:nth-child(38),
 #slide40:checked ~ #controls label:nth-child(39) {
-	background: url('../img/arrows-sprite.png') no-repeat;
+	background-image: url('../img/arrows-sprite.png');
+	background-position: -0px 0px;
+	background-repeat: no-repeat;
+	background-color: transparent;
 	float: left;
-	margin: 0 0 0 17px;
+	margin: 0 0 0 11px;
 	display: block;
     border-radius: 30px;
     /*background-color: #545454;*/
 	box-shadow: none;
-	height:30px;
+	height:35px;
 	width:30px;	
 	border-bottom: none;
 	border-right: none;	
@@ -620,14 +626,17 @@
 #slide133:checked ~ #controls1 label:nth-child(65),
 #slide134:checked ~ #controls1 label:nth-child(66),
 #slide135:checked ~ #controls1 label:nth-child(1) {
-	background: url('../img/next.png') no-repeat;
+	background-image: url('../img/arrows-sprite.png');
+	background-position: -26px 0px;
+	background-repeat: no-repeat;
+	background-color: transparent;
 	float: right;
 	margin: 0 10px 0 0;
 	display: block;
     border-radius: 30px;
     /*background-color: #545454;*/
 	box-shadow: none;
-	height:30px;
+	height:35px;
 	width:30px;
 	border-bottom: none;
 	border-right: none;
@@ -700,14 +709,17 @@
 #slide133:checked ~ #controls1 label:nth-child(63),
 #slide134:checked ~ #controls1 label:nth-child(64),
 #slide135:checked ~ #controls1 label:nth-child(65) {
-	background: url('../img/prev.png') no-repeat;
+	background-image: url('../img/arrows-sprite.png');
+	background-position: -0px 0px;
+	background-repeat: no-repeat;
+	background-color: transparent;
 	float: left;
-	margin: 0 0 0 17px;
+	margin: 0 0 0 11px;
 	display: block;
     border-radius: 30px;
     /*background-color: #545454;*/
 	box-shadow: none;
-	height:30px;
+	height:35px;
 	width:30px;	
 	border-bottom: none;
 	border-right: none;	
@@ -907,14 +919,17 @@
 #slide342:checked ~ #controls2 label:nth-child(194),
 #slide343:checked ~ #controls2 label:nth-child(195),
 #slide344:checked ~ #controls2 label:nth-child(1) {
-	background: url('../img/next.png') no-repeat;
+	background-image: url('../img/arrows-sprite.png');
+	background-position: -26px 0px;
+	background-repeat: no-repeat;
+	background-color: transparent;
 	float: right;
 	margin: 0 10px 0 0;
 	display: block;
     border-radius: 30px;
     /*background-color: #545454;*/
 	box-shadow: none;
-	height:30px;
+	height:35px;
 	width:30px;
 	border-bottom: none;
 	border-right: none;
@@ -1115,14 +1130,17 @@
 #slide342:checked ~ #controls2 label:nth-child(192),
 #slide343:checked ~ #controls2 label:nth-child(193),
 #slide344:checked ~ #controls2 label:nth-child(194) {
-	background: url('../img/prev.png') no-repeat;
+	background-image: url('../img/arrows-sprite.png');
+	background-position: -0px 0px;
+	background-repeat: no-repeat;
+	background-color: transparent;
 	float: left;
-	margin: 0 0 0 17px;
+	margin: 0 0 0 11px;
 	display: block;
     border-radius: 30px;
     /*background-color: #545454;*/
 	box-shadow: none;
-	height:30px;
+	height:35px;
 	width:30px;	
 	border-bottom: none;
 	border-right: none;	

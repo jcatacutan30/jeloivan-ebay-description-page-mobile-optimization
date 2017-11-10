@@ -1098,7 +1098,28 @@ table {
 
 
 
-@media only screen and (min-width: 500px) and (max-width: 600px) {
+/*@media only screen and (min-width: 500px) and (max-width: 600px) {
+
+    #cc-slider {
+        display: none !important;
+    }
+
+    #cc-slider1 {
+        display: block !important;
+    }
+
+    #cc-slider1 {
+        width: 100% !important;
+    }
+
+    #slide15:checked ~ #controls1 label:nth-child(9),
+    #slide23:checked ~ #controls1 label:nth-child(1) {
+        display: none !important;
+    }
+
+}*/
+
+@media only screen and (min-width: 575px) and (max-width: 768px) {
 
     #cc-slider {
         display: none !important;
@@ -1129,6 +1150,52 @@ table {
 
 @media only screen and (min-width: 56px) and (max-width: 510px) {
 
+    /*#cc-slider, #cc-slider1 {
+        display: none !important;
+    }
+
+    #cc-slider2 {
+        display: block !important;
+    }
+
+    #cc-slider2 {
+        width: 100% !important;
+    }
+
+    #slide150:checked ~ #controls2 label:nth-child(27) {
+        display: none !important;
+    }
+    #slide176:checked ~ #controls2 label:nth-child(1) {
+        display: none !important;
+    }*/
+
+    #logo-cont > img {
+        margin: 0 4px;
+    }
+    .desktop-display > img:nth-child(1) {
+        width: 18%;
+    }
+    .desktop-display > img:nth-child(4) {
+        width: 22%;
+    }
+
+    #product-images-container h1 {
+        font-size: 12px;
+    }
+
+    #footer > div:first-child {
+        padding: 0 3px 0 0;
+    }
+    #footer > div:first-child > img {
+        width: 45px;
+    }
+    #footer > div > p {
+        font-size: 12px;
+    }
+}
+
+@media only screen and (min-width: 56px) and (max-width: 570px) {
+
     #cc-slider, #cc-slider1 {
         display: none !important;
     }
@@ -1146,27 +1213,6 @@ table {
     }
     #slide176:checked ~ #controls2 label:nth-child(1) {
         display: none !important;
-    }
-
-    #logo-cont > img {
-        margin: 0 4px;
-    }
-    .desktop-display > img:nth-child(1) {
-        width: 18%;
-    }
-    .desktop-display > img:nth-child(4) {
-        width: 22%;
-    }
-
-    #product-images-container h1 {
-        font-size: 12px;
-    }
-
-    #footer > div:first-child > img {
-        width: 60px;
-    }
-    #footer > div > p {
-        font-size: 15px;
     }
 }
 
