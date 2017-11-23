@@ -1119,7 +1119,7 @@ table {
 
 }*/
 
-@media only screen and (min-width: 575px) and (max-width: 768px) {
+@media only screen and (min-width: 575px) and (max-width: 880px) {
 
     #cc-slider {
         display: none !important;
