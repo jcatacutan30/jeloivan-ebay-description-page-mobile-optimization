@@ -213,9 +213,9 @@ table {
 /* Objects */
 
 #brands-scroller {
-    width: 886px;
+    width: 100%;
     height: 60px;
-    float: right;
+    /*float: right;*/
 }
 
 #other-product-scroller {
