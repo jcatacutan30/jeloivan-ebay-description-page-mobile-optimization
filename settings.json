@@ -4,8 +4,8 @@
     "STORE_CODE": "ecell",
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
-    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/NEW_TEMPLATE",
-    "TEMPLATE_CODE": "NEW_TEMPLATE",
+    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/INTM",
+    "TEMPLATE_CODE": "INTM",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
 
