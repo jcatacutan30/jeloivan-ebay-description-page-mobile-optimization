@@ -575,23 +575,23 @@ table {
     clear: both;
     background: #ae9962;
 }
-#footer > div {
+#footer > a > div {
     display: inline-block;
 }
-#footer > div:first-child {
+#footer > a > div:first-child {
     padding: 0 15px 0 0;
 }
-#footer > div:first-child > img {
+#footer > a > div:first-child > img {
     width: 80px;
     vertical-align: middle;
 }
-#footer > div > p {
+#footer > a > div > p {
     font-size: 23px;
     font-weight: 700;
     text-transform: uppercase;
     color: #fff;
 }
-#footer > div > p > span.emphasize {
+#footer > a > div > p > span.emphasize {
     font-weight: 900;
     color: #000000;
 }

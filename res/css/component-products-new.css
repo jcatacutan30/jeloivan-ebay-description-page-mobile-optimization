@@ -17,7 +17,7 @@
     color: #ef023f;
     cursor: pointer;
     text-decoration: none;
-} 
+}
 
 #cc-slider3 {
 	text-align: center;
@@ -43,7 +43,7 @@
     border-bottom: solid 1px #e3e3e3;
     border-top: solid 1px #e3e3e3;
     border-right: solid 1px #e3e3e3;
-    margin-left: -3px;
+    /*margin-left: -3px;*/
 }
 
 #other-products-row2 a:nth-child(2) img {
@@ -65,6 +65,13 @@
     border-bottom: solid 1px #e3e3e3;
     border-top: solid 1px #e3e3e3;
     border-left: solid 1px #e3e3e3;
+}
+
+#other-products-row2 a:last-child img {
+    border-right: solid 1px #e3e3e3;
+    border-bottom: solid 1px #e3e3e3;
+    border-top: solid 1px #e3e3e3;
+    /*border-left: solid 1px #e3e3e3;*/
 }
 
 #other-products-row2 {
@@ -130,7 +137,7 @@
 #slide56:checked ~ #cc-slides3 .inner { margin-left:-500%; }
 #slide57:checked ~ #cc-slides3 .inner { margin-left:-600%; }
 #slide58:checked ~ #cc-slides3 .inner { margin-left:-700%; }
-#slide58:checked ~ #cc-slides3 .inner { margin-left:-800%; }
+#slide59:checked ~ #cc-slides3 .inner { margin-left:-800%; }
 
 /* Safari 5+ ONLY */
 ::i-block-chrome, #slide51:checked ~ #cc-slides3 .inner { margin-left:0; }
@@ -141,8 +148,7 @@
 ::i-block-chrome, #slide56:checked ~ #cc-slides3 .inner { margin-left: -499.7%; }
 ::i-block-chrome, #slide57:checked ~ #cc-slides3 .inner { margin-left:-600%; }
 ::i-block-chrome, #slide58:checked ~ #cc-slides3 .inner { margin-left:-700%; }
-::i-block-chrome, #slide58:checked ~ #cc-slides3 .inner { margin-left:-800%; }
-
+::i-block-chrome, #slide59:checked ~ #cc-slides3 .inner { margin-left:-800%; }
 
 #slide1001:checked ~ #cc-slides4 .inner { margin-left:0; }
 #slide1002:checked ~ #cc-slides4 .inner { margin-left:-100%; }
@@ -179,7 +185,7 @@
 }
 
 #cc-slides3 .inner {
-	width: 700%;
+	width: 800%;
 	line-height: 0;
 }
 
@@ -189,7 +195,8 @@
 }
 
 #cc-slides3 article {
-    width: 14.2855%;
+    /*width: 14.2855%;*/
+    width: calc(100% / 8);
     float: left;
 }
 
@@ -261,7 +268,8 @@
 #slide55:checked ~ #controls3 label:nth-child(6),
 #slide56:checked ~ #controls3 label:nth-child(7),
 #slide57:checked ~ #controls3 label:nth-child(8), 
-#slide58:checked ~ #controls3 label:nth-child(1) {
+#slide58:checked ~ #controls3 label:nth-child(9),
+#slide59:checked ~ #controls3 label:nth-child(1) {
 	background-image: url('../img/arrows-sprite.png');
 	background-position: -32px 0px;
 	background-repeat: no-repeat;
@@ -278,14 +286,15 @@
 }
 
 
-#slide51:checked ~ #controls3 label:nth-child(8),
+#slide51:checked ~ #controls3 label:nth-child(9),
 #slide52:checked ~ #controls3 label:nth-child(1),
 #slide53:checked ~ #controls3 label:nth-child(2),
 #slide54:checked ~ #controls3 label:nth-child(3),
 #slide55:checked ~ #controls3 label:nth-child(4),
 #slide56:checked ~ #controls3 label:nth-child(5),
 #slide57:checked ~ #controls3 label:nth-child(6), 
-#slide58:checked ~ #controls3 label:nth-child(7) {
+#slide58:checked ~ #controls3 label:nth-child(7),
+#slide59:checked ~ #controls3 label:nth-child(8) {
 	background-image: url('../img/arrows-sprite.png');
 	background-position: -0px 0px;
 	background-repeat: no-repeat;
