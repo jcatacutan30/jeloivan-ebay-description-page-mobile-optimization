@@ -34,6 +34,14 @@
 	display: none;
 }
 
+#other-products-row2 article img {
+    width: 280px;
+    height: 163px;
+    border-bottom: solid 1px #e3e3e3;
+    border-top: solid 1px #e3e3e3;
+    margin-left: -4px;
+}
+
 #other-products-row2 a:nth-child(1) img {
     /*width: 346px;
     height: 187px;*/
