@@ -4,8 +4,8 @@
     "STORE_CODE": "ecell",
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
-    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/GT",
-    "TEMPLATE_CODE": "GT",
+    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/CAGR",
+    "TEMPLATE_CODE": "CAGR",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
 
