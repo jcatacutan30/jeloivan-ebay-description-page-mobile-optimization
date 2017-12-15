@@ -4,8 +4,8 @@
     "STORE_CODE": "ecell",
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
-    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/SBRE",
-    "TEMPLATE_CODE": "SBRE",
+    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/GENO",
+    "TEMPLATE_CODE": "GENO",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
 
