@@ -62,32 +62,31 @@ a:hover, a:active {
 p.note {
     margin-top: 5px;
     font-style: italic;
-    color: #80bd37;
+    color: #b4a6bd;
 }
 
 #product-images-container #title-area {
-    background: #80bd37;
+    background: #b4a6bd;
 }
 
 #content1 .left p span.emphasize {
-    color: #80bd37;
+    color: #b4a6bd;
 }
 
 .tab_container [id^="tab"]:checked + label {
-    box-shadow: inset 0 3px #80bd37 !important;
+    box-shadow: inset 0 3px #b4a6bd !important;
 
 }
 
 .tab_container [id^="tab"]:checked + label img {
-    background-color: #80bd37 !important;
+    background-color: #b4a6bd !important;
 }
 
-.banner-container:nth-child(1):hover, .banner-container:nth-child(2):hover {
-    outline: 1px solid #80bd37 !important;
+.banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
+    outline: 1px solid #b4a6bd;
 }
 
 /* css change color for lisences EOL */
-
 span.long-desc {
     font-size: 10px;
 }
@@ -117,15 +116,9 @@ table {
     clear: both;
 }
 
-#top-header .bottom {
-    margin-top: -44px;
-}
 
 #logo-container {
     display: inline-block;
-    z-index: 1;
-    position: relative;
-    left: 15px;
 }
 
 #logo-container #mobile-logo {
@@ -140,39 +133,21 @@ table {
     margin-right: 15px;
 }
 
-#positive-feedback {
-    position: absolute;
-    top: 65px;
-    margin-left: 214px;
-}
-
-#visit-shop {
-    margin-left: 196px;
-}
-
 #customer-support-container #mobile-sup {
-    display:none;
+    display:none !important;
 }
 
 #customer-support-container #mobile-sup2 {
-    display:none;
+    display:none !important;
 }
 
 #top-banner-container {
     font-size:0;
     margin: 10px auto 10px auto;
-
 }
-
-#top-banner-border {
-    border-bottom: 5px solid #7c7c7c;
-    margin-bottom: 10px;
-}
-
 
 #top-banner-container .banner-container:nth-child(4) {
     margin-right: 0px;
-    width: 516px;
 }
 
 .banner-container {
@@ -180,18 +155,8 @@ table {
     height: auto;
     margin: 0 9px 0 0;
     float: left;
-    outline: 1px solid #e3e3e3;
 }
 
-.banner-container:nth-child(3){
-    display:none;
-}
-
-#visit-store-bar {
-    background: url("../img/sub-head-bg.png") repeat-x;
-    height: 44px;
-    position: relative;
-}
 
 #body-content {
     margin-top:10px
@@ -223,7 +188,7 @@ table {
 /* End of Objects */
 
 #brands {
-    display: none;
+    margin-bottom: 10px;
 }
 
 #brands h1 {
@@ -713,14 +678,6 @@ table {
 
 
 
-@media only screen and (min-width: 481px) and (max-width: 1024px) {
-
-    #top-banner-container .banner-container:nth-child(4) {
-        margin-right: 0px;
-        width: 49.3%;
-    }
-
-}
 
 
 
@@ -739,9 +696,6 @@ table {
         margin-bottom: 10px;
     }
 
-    #logo-container #desktop-logo {
-        width: 97% !important;
-    }
 }
 
 
@@ -1009,53 +963,12 @@ table {
     }
 }
 
-@media only screen and (min-width: 350px) and (max-width: 360px) {
-
-    #positive-feedback {
-        top: 60px !important;
-        margin-left: 180px !important;
-    }
-}
-
-@media only screen and (min-width: 320px) and (max-width: 360px) {
-
-    #logo-container {
-        left: 0px;
-    }
-
-    #visit-shop {
-        margin-left: 140px;
-    }
-
-    #desktop-logo {
-        width: 150px !important;
-    }
-
-    #feedback-banner {
-        width: 115px !important;
-    }
-
-    #positive-feedback {
-        top: 60px !important;
-        margin-left: 170px !important;
-    }
-}
-
-@media only screen and (min-width: 320px) and (max-width: 550px) {
-
-    #top-banner-container .banner-container:nth-child(4) {
-        margin-right: 0px;
-        width: 100% !important;
-    }
-}
-
 @media only screen and (min-width: 320px) and (max-width: 500px) {
     #top-banner-container .banner-container {
         width: 49.7% !important;
         height: auto;
         margin: 0;
     }
-
 
     #top-banner-container .banner {
         width: 100%;
@@ -1159,20 +1072,14 @@ table {
         width: 100% !important;
     }
 
-    #desktop-logo {
-        width: 180px;
+    #logo-container {
+        width: 240px !important;
     }
 
-    #positive-feedback {
-        top: 75px;
+    #logo-container #desktop-logo {
+        width: 240px;
     }
 
-    #feedback-banner {
-        width: 130px;
-    }
-    #desktop-sup {
-        width: 270px;
-    }
 
     #customer-support-container #desktop-sup {
         display: none;
@@ -1436,19 +1343,44 @@ table {
     }
 }
 
-@media only screen and (min-width: 481px) and (max-width: 720px) {
+
+@media only screen and (min-width: 660px) and (max-width: 767px) {
     #customer-support-container #desktop-sup {
-        display: none;
+        display: inline-block;
+    }
+
+    #customer-support-container {
+        margin-top: 35px;
     }
 }
 
-@media only screen and (min-width: 481px) and (max-width: 767px) {
-
-
+@media only screen and (min-width: 56px) and (max-width: 660px) {
     #customer-support-container #mobile-sup {
-        display: inline-block;
-        margin-top: -10px;
+        display: none !important;
     }
+    #customer-support-container #desktop-sup {
+        display: none !important;
+    }
+    #customer-support-container {
+        display: none !important
+    }
+
+    #logo-container {
+        display: block;
+        width: 300px;
+        margin: 0 auto;
+    }
+
+
+
+    #customer-support-container #mobile-sup2 {
+        display: none;
+    }
+
+}
+
+
+@media only screen and (min-width: 481px) and (max-width: 767px) {
 
     #brands-scroller {
         width: 100% !important;
@@ -1528,8 +1460,9 @@ table {
         width: 100%;
     }
 
-    #feedback-banner {
-        width: 130px;
+
+    #logo-container #desktop-logo {
+        width: 300px;
     }
 
     #top-banner-container .banner {
@@ -1815,11 +1748,12 @@ table {
         width: 100%;
     }
 
-    #feedback-banner {
-        width: 130px;
+    #desktop-logo {
+        width: 300px;
     }
-    #desktop-sup {
-        width: 270px;
+
+    #customer-support-container {
+        margin-top: 35px;
     }
     #top-banner-container .banner {
         width: 100%;
@@ -2193,6 +2127,4 @@ table {
 ::i-block-chrome, #logo-container {
     float: left;
 }
-
-
 
