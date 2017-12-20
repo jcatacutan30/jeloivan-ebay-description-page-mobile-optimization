@@ -88,8 +88,36 @@ p.note {
     color: #80bd37;
 }
 
+p.note-hcd {
+    margin-top: 5px;
+    font-style: italic;
+    color: #80bd37;
+}
+p.note-ecell {
+    margin-top: 5px;
+    font-style: italic;
+    color: #284a9e;
+}
+p.note-acc {
+    margin-top: 5px;
+    font-style: italic;
+    color: #284a9e;
+}
+
 #product-images-container #title-area {
     background: #80bd37;
+}
+
+#product-images-container #title-area-hcd {
+    background: #80bd37;
+}
+
+#product-images-container #title-area-ecell {
+    background: #284a9e;
+}
+
+#product-images-container #title-area-acc {
+    background: #284a9e;
 }
 
 #content1 .left p span.emphasize {
@@ -586,13 +614,78 @@ table {
     clear: both;
     background: #80bd37;
 }
+#footer-hcd {
+    width: 1043px;
+    text-align: center;
+    font-style: italic;
+    color: #636363;
+    font-size: 15px;
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 20px;
+    padding: 5px 5px 0;
+    margin: 60px 0 40px 0;
+    clear: both;
+    background: #284a9e;
+}
+#footer-ecell {
+    width: 1043px;
+    text-align: center;
+    font-style: italic;
+    color: #636363;
+    font-size: 15px;
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 20px;
+    padding: 5px 5px 0;
+    margin: 60px 0 40px 0;
+    clear: both;
+    background: #284a9e;
+}
+#footer-acc {
+    width: 1043px;
+    text-align: center;
+    font-style: italic;
+    color: #636363;
+    font-size: 15px;
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 20px;
+    padding: 5px 5px 0;
+    margin: 60px 0 40px 0;
+    clear: both;
+    background: #284a9e;
+}
 #footer > a > div {
+    display: inline-block;
+}
+#footer-hcd > a > div {
+    display: inline-block;
+}#footer-ecell > a > div {
+    display: inline-block;
+}#footer-acc > a > div {
     display: inline-block;
 }
 #footer > a > div:first-child {
     padding: 0 15px 0 0;
 }
+#footer-hcd > a > div:first-child {
+    padding: 0 15px 0 0;
+}#footer-ecell > a > div:first-child {
+    padding: 0 15px 0 0;
+}#footer-acc > a > div:first-child {
+    padding: 0 15px 0 0;
+}
 #footer > a > div:first-child > img {
+    width: 80px;
+    vertical-align: middle;
+}
+#footer-hcd > a > div:first-child > img {
+    width: 80px;
+    vertical-align: middle;
+}
+#footer-ecell > a > div:first-child > img {
+    width: 80px;
+    vertical-align: middle;
+}
+#footer-acc > a > div:first-child > img {
     width: 80px;
     vertical-align: middle;
 }
@@ -602,7 +695,37 @@ table {
     text-transform: uppercase;
     color: #fff;
 }
+#footer-hcd > a > div > p {
+    font-size: 23px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+}
+#footer-ecell > a > div > p {
+    font-size: 23px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+}
+#footer-acc > a > div > p {
+    font-size: 23px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+}
 #footer > a > div > p > span.emphasize {
+    font-weight: 900;
+    color: #000000;
+}
+#footer-hcd > a > div > p > span.emphasize {
+    font-weight: 900;
+    color: #000000;
+}
+#footer-ecell > a > div > p > span.emphasize {
+    font-weight: 900;
+    color: #000000;
+}
+#footer-acc > a > div > p > span.emphasize {
     font-weight: 900;
     color: #000000;
 }
