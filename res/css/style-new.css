@@ -79,28 +79,28 @@ a:hover, a:active {
 p.note {
     margin-top: 5px;
     font-style: italic;
-    color: #010101;
+    color: #2e3756;
 }
 
 #product-images-container #title-area {
-    background: #010101;
+    background: #2e3756;
 }
 
 #content1 .left p span.emphasize {
-    color: #010101;
+    color: #2e3756;
 }
 
 .tab_container [id^="tab"]:checked + label {
-    box-shadow: inset 0 3px #010101 !important;
+    box-shadow: inset 0 3px #2e3756 !important;
 
 }
 
 .tab_container [id^="tab"]:checked + label img {
-    background-color: #010101 !important;
+    background-color: #2e3756 !important;
 }
 
 .banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
-    outline: 1px solid #010101;
+    outline: 1px solid #2e3756;
 }
 
 /* css change color for lisences EOL */
@@ -578,7 +578,7 @@ table {
     padding: 5px 5px 0;
     margin: 60px 0 40px 0;
     clear: both;
-    background: #010101;
+    background: #2e3756;
 }
 #footer > a > div {
     display: inline-block;
@@ -598,7 +598,7 @@ table {
 }
 #footer > a > div > p > span.emphasize {
     font-weight: 900;
-    color: #9b9b9b;
+    color: #b69852;
 }
 
 #object-footer {
