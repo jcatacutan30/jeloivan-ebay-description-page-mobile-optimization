@@ -2,19 +2,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
 <meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro" rel="stylesheet">
-<link href="{{>template-url}}css/style.css" rel="stylesheet" type="text/css">
-<link href="{{>template-constants}}object/css/style_tab.css" rel="stylesheet">
-<link href="{{>template-constants}}object/css/component.css" media="screen, projection" rel="stylesheet" type="text/css">
+<link href="css/component-brands-new.css" media="screen, projection" rel="stylesheet" type="text/css">
+<link href="{{>template-url}}css/component-products-new.css" media="screen, projection" rel="stylesheet" type="text/css">
+<link href="{{>template-url}}css/style-new.css" rel="stylesheet" type="text/css">
+<link href="{{>template-url}}css/style_tab-new.css" rel="stylesheet">
 	<div class="wrapper">
 		<div id="header">
 				<div id="top-header">
-					<div id="logo-container">
-						<img id="desktop-logo" src="{{>template-constants}}img/ecell-logo-{{>country-code}}.png">
-						<img id="mobile-logo" src="{{>template-constants}}img/ecell-logo-{{>country-code}}.png">
+					<div id="logo-cont" class="desktop-display">
+						<img id="ecell-logo" src="{{>template-constants}}img/logo-ecell-{{>country-code}}.png">
+						<a class="h-hcd" href=""><img id="hcd-logo" src="{{>template-constants}}img/logo-hcd-{{>country-code}}.png"></a>
+						<img id="ecell-fb" src="{{>template-constants}}img/headcd-feedback-{{>country-code}}.png">
+						<a class="h-visit" href=""><img id="visit-shop" src="{{>template-constants}}img/visit-shop-{{>country-code}}.png"></a>
 					</div>
-					<div id="customer-support-container">
+					<div id="logo-cont" class="mobile-display">
+						<div clsss="logo-top">
+							<img id="ecell-logo" src="{{>template-constants}}img/logo-ecell-{{>country-code}}.png">
+							<img id="hcd-logo" src="{{>template-constants}}img/logo-hcd-{{>country-code}}.png">
+						</div>
+						<div class="logo-bot">
+							<img id="ecell-fb" src="{{>template-constants}}img/headcd-feedback-{{>country-code}}.png">
+							<img id="visit-shop" src="{{>template-constants}}img/visit-shop-{{>country-code}}.png">
+						</div>
+					</div>
+					<!-- <div id="customer-support-container">
 					<img id="desktop-sup" src="{{>template-constants}}img/customer-support-{{>country-code}}.png">
-					<a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup" src="{{>template-constants}}img/customer-support-phone-{{>country-code}}.png"></a>
+					<a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup" src="{{>template-constants}}img/customer-support-{{>country-code}}.png"></a>
 					<a href="{{>template-constants}}img/customer-support-link-{{>country-code}}.png"><img id="mobile-sup2" src="{{>template-constants}}img/customer-support-icon-{{>country-code}}.png"></a>
 						<div id="popup1" class="overlay1">
 							<div class="popup">
@@ -25,32 +38,10 @@
 							</div>
 						</div>
 						<div class="clearer"></div>
-					</div>
+					</div> -->
 					<div class="clearer"></div>
 				</div>
-				<div id="top-banner-container">
-					<div class="banner-container">
-					<a href="http://my.{{>country-domain}}/ws/eBayISAPI.dll?AcceptSavedSeller&rt=nc&ssPageName=STRK%3AMEFS%3AADDSTR&sellerid=e_cell&guest=1"><img class="banner" src="{{>template-url}}img/dealsbtn.png"></a>
-					</div>
-					<div class="banner-container">
-					<a href="http://www.{{>country-domain}}/usr/e_cell"><img class="banner" src="{{>template-url}}img/followbtn.png"></a>
-					</div>
-					<div class="banner-container">
-					<a href="http://stores.{{>country-domain}}/E-Cell-Global/Head-Case-Designs-Shop-/_i.html?_nkw=Create+Your+Own&submit=Search&_fsub=4723616010&_sid=103842470"><img class="banner" src="{{>template-url}}img/customizebtn.png"></a>
-					</div>
-					<div class="banner-container">
-					<img  class="banner" src="{{>template-url}}img/sellpoint-1.png">
-					</div>
-					<div class="clearer"></div>
-				</div>
-				
-				<div id="brands">
-					<img id="brands-label" src="{{>template-url}}img/b2b-bg.png">
-					<h1>Our Brands</h1>
-					<object id="brands-scroller" data="{{>template-constants}}object/brands.html"></object>
-					<div class="clearer"></div>
-				</div>
-		<div id="main-banner-container">
+		<div id="main-banner-container" class="hcd-space">
 			<img src="{{>template-url}}img/main-banner.jpg">
 		</div>
 		</div>
@@ -67,7 +58,8 @@
 							<input id="tab6" type="radio" name="tabs1">	
 								<div id="thumbnail-images-area">
 									<div id="design-thumbnail">
-										<div class="sprite-designs-text"></div>
+										<!-- <div class="sprite-designs-text"></div> -->
+										<div class="designs-text titles">designs</div>
 										<label for="tab5">
 											<div class="thumbnail-container">
 												<img class="thumbnail" src="{{>product-image}}">
@@ -76,7 +68,8 @@
 										</label>
 									</div>
 									<div id="features-thumbnail">
-										<div class="sprite-features-text"></div>
+										<!-- <div class="sprite-features-text"></div> -->
+										<div class="features-text titles">features</div>
 										<label for="tab6" style="">
 											<div class="thumbnail-container">
 												<img class="thumbnail1" src="{{>features-image}}">
@@ -103,31 +96,251 @@
 					</div>
 					<div class="clearer"></div>
 				</div>
-				<div class="bottom-border"></div>
+				<!-- <div class="bottom-border"></div> -->
 		</div>	
 	</div>
+	<div class="wrapper">
 		<div id="other-products-content">
-				<div id="other-products-area-container">
-			<div class="wrapper">
+			<h1 id="other-cases-h1" class="titles">CHECK OUT OUR OTHER CASES</h1>
+			<div id="other-products-area-container">
+				<!-- <div class="wrapper">
 					<div id="other-products-area">
-                    <object id="object-other-products" data="{{>template-constants}}object/checkout-other-cases-{{>country-code}}.html"></object>
+						<h1 id="other-cases-h1">CHECK OUT OUR OTHER CASES</h1>
 						<div id="other-products-row1">
 							<a href="http://stores.{{>country-domain}}/E-Cell-Global/?_nkw=Hard+Case"><img src="{{>template-constants}}img/product-types/prod-hc-{{>country-code}}.png"></a>
 							<img class="other-cases-image" src="{{>template-constants}}img/product-types/prod-text-{{>country-code}}.png">
 							<a href="http://stores.{{>country-domain}}/E-Cell-Global/?_nkw=Silicone+Case"><img src="{{>template-constants}}img/product-types/prod-tp-{{>country-code}}.png"></a>
 						</div>
-				</div>
-			</div>
-			<div class="other-products-wrapper">
-					<div id="other-products-row2">
-						<object id="other-product-scroller" data="{{>template-constants}}object/other-products.html"></object>
 					</div>
-			</div>
+				</div> -->
+				<div class="other-products-wrapper">
+					<div id="other-products-row2">
+						<article id="cc-slider3">
+							<input checked="checked" name="cc-slider3" id="slide51" type="radio">
+							<input name="cc-slider3" id="slide52" type="radio">
+							<input name="cc-slider3" id="slide53" type="radio">
+							<input name="cc-slider3" id="slide54" type="radio">
+							<input name="cc-slider3" id="slide55" type="radio">
+							<input name="cc-slider3" id="slide56" type="radio">
+							<input name="cc-slider3" id="slide57" type="radio">
+							<input name="cc-slider3" id="slide58" type="radio">
+							<input name="cc-slider3" id="slide59" type="radio">
+
+							<div id="cc-slides3">
+								<div id="overflow">
+									<div class="inner">
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Hard+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-hc.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Silicone+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-tp.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Replacement+Battery" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-rb.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Hybrid+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-hy.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Leather+Book+Wallet" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-lb.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Flip+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-fd.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Liquid+Glitter" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-06.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Aluminium+Bumper" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-11.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Watch+Strap" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-34.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Arm+Band" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-29.png"></a>
+											<!-- <a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Neo+Hybrid" target="_blank"> --><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-ab.png"><!-- </a> -->
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Carbon+Fibre" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-13.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Glitter+Coated" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-12.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Leather+Back+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-08.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Leather+Pouch" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-44.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Leather+Textured+Wallet" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-41.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Premium+Leather" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-42.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Wood+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-10.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Liquid+Snow" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-31.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Liquid+Sequins" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-30.png"></a>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Power+Adapter+Cable" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-37.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=T+Shirt" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-52.png"></a>
+										</article>
+										<article>
+											
+										</article>
+									</div>
+								</div>
+							</div>
+							<div id="controls3">
+								<label for="slide51"></label>
+								<label for="slide52"></label>
+								<label for="slide53"></label>
+								<label for="slide54"></label>
+								<label for="slide55"></label>
+								<label for="slide56"></label>
+								<label for="slide57"></label>
+								<label for="slide58"></label>
+							</div>
+						</article>
+						<article id="cc-slider4">
+							<input checked="checked" name="cc-slider4" id="slide1001" type="radio">
+							<input name="cc-slider4" id="slide1002" type="radio">
+							<input name="cc-slider4" id="slide1003" type="radio">
+							<input name="cc-slider4" id="slide1004" type="radio">
+							<input name="cc-slider4" id="slide1005" type="radio">
+							<input name="cc-slider4" id="slide1006" type="radio">
+							<input name="cc-slider4" id="slide1007" type="radio">
+							<input name="cc-slider4" id="slide1008" type="radio">
+							<input name="cc-slider4" id="slide1009" type="radio">
+							<input name="cc-slider4" id="slide1010" type="radio">
+							<input name="cc-slider4" id="slide1011" type="radio">
+							<input name="cc-slider4" id="slide1012" type="radio">
+							<input name="cc-slider4" id="slide1013" type="radio">
+							<input name="cc-slider4" id="slide1014" type="radio">
+							<input name="cc-slider4" id="slide1015" type="radio">
+							<input name="cc-slider4" id="slide1016" type="radio">
+							<input name="cc-slider4" id="slide1017" type="radio">
+							<input name="cc-slider4" id="slide1018" type="radio">
+							<input name="cc-slider4" id="slide1019" type="radio">
+							<input name="cc-slider4" id="slide1020" type="radio">
+							<input name="cc-slider4" id="slide1021" type="radio">
+							<input name="cc-slider4" id="slide1022" type="radio">
+
+							<div id="cc-slides4">
+								<div id="overflow">
+									<div class="inner">
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Hard+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-hc.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Silicone+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-tp.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Replacement+Battery" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-rb.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Hybrid+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-hy.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Leather+Book+Wallet" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-lb.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Flip+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-fd.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Liquid+Glitter" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-06.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Aluminium+Bumper" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-11.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Watch+Strap" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-34.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Arm+Band" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-29.png"></a>
+										</article>
+										<article>
+											<!-- <a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Neo+Hybrid" target="_blank"> --><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-ab.png"><!-- </a> -->
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Carbon+Fibre" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-13.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Glitter+Coated" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-12.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Leather+Back+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-08.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Leather+Pouch" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-44.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Leather+Textured+Wallet" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-41.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Premium+Leather" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-42.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Wood+Case" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-10.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Liquid+Snow" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-31.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Liquid+Sequins" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-30.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=Power+Adapter+Cable" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-37.png"></a>
+										</article>
+										<article>
+											<a href="http://stores.ebay.co.uk/E-Cell-Global/?_nkw=T+Shirt" target="_blank"><img src="http://www.elcellonline.com/ebaytemplates/_constants/product-types/prod-52.png"></a>
+										</article>
+									</div>
+								</div>
+							</div>
+							<div id="controls4">
+								<label for="slide1001"></label>
+								<label for="slide1002"></label>
+								<label for="slide1003"></label>
+								<label for="slide1004"></label>
+								<label for="slide1005"></label>
+								<label for="slide1006"></label>
+								<label for="slide1007"></label>
+								<label for="slide1008"></label>
+								<label for="slide1009"></label>
+								<label for="slide1010"></label>
+								<label for="slide1011"></label>
+								<label for="slide1012"></label>
+								<label for="slide1013"></label>
+								<label for="slide1014"></label>
+								<label for="slide1015"></label>
+								<label for="slide1016"></label>
+								<label for="slide1017"></label>
+								<label for="slide1018"></label>
+								<label for="slide1019"></label>
+								<label for="slide1020"></label>
+								<label for="slide1021"></label>
+								<label for="slide1022"></label>
+							</div>
+						</article>
+						<div class="clearer"></div>
+					</div>
 				</div>
-				<div class="bottom-border"></div>
+			</div>
+				<!-- <div class="bottom-border show-always"></div> -->
 		</div>
-	<div class="wrapper">
-		<div id="content-tabs">
+	</div>
+	<div class="wrapper"><div class="desc-title titles">Description</div>
+		<div class="description-info">
+			<div class="left" vocab="http://schema.org/" typeof="Product">
+                <span class="desc-cont">
+					{{>description}}
+                </span>
+			</div>
+			<!-- <div class="divider-border"></div> -->
+			<div class="right">
+				<br clear="all">
+				<div class="desc-details"><h3>Features</h3>
+					{{>features}}
+				</div>
+				<!-- <div class="divider-border"></div> -->
+				<div class="desc-details"><h3>Supplied</h3>
+					{{>supplied}}
+				</div>
+				<!-- <div class="divider-border"></div> -->
+				<div class="desc-details"><h3>Save</h3>
+					{{>free-shipping}}
+				</div>
+			</div>
+			<br clear="all">
+		</div>
+
+		<div id="copyright-info">
+            {{>copyright}}
+		</div>
+		<!-- <div id="content-tabs">
 				<div id="detail-text-area">
 					<div class="tab_container">
 						<input id="tab1" type="radio" name="tabs" checked>
@@ -166,24 +379,50 @@
 							</div>
 						</section>
 						<section id="content2" class="tab-content">
-							<object id="company-tab" data="{{>template-constants}}object/company-tab.html"></object>
+							<div id="company-info">
+								<img id="company-headcase" src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/company-headcase.png">
+								<h3>About Head Case Designs</h3>
+								<p>We understand that everything you put on your body, wear on your face and carry in your pocket is an expression of your individuality. That's why we created the largest selection of artistically designed cases in the industry. With over 8,000 original styles ranging from punk to princess, gamer to sports fan, no matter what you're into, we've got the perfect phone or tablet case for you.</p>
+								<br>
+								<br>
+								<br>
+								<img id="company-ecell" src="http://www.elcellonline.com/listingimages2/templates_ebay/constantimages/company-ecell.png">
+								<p>Head Case Designs is a registered trademark of Ecell Global Ltd., a trusted online retailer of consumer electronic products since 2005. We operate a network of global offices to provide the best possible customer service, sourcing, and delivery options for our customers. We're constantly reinvesting in new technologies, and process improvements, which has allowed us to perfect the manufacturing process. It's this process that allows us to offer you the highest quality products at the best possible price. Our manufacturing and service distribution centers are strategically located across the globe from our head offices in the UK to Germany and Italy which anchor our European manufacturing and distribution, to Australia, Asia, and the Americas, supported by offices on both east and west coasts.</p>
+							</div>
+
+							<div id="copyright-info">
+                                {{>copyright}}
+							</div>
 						</section>
 						<section id="content3" class="tab-content">
-							<object id="support-tab" data="{{>template-constants}}object/support-tab.html"></object>
+							<div id="support-info">
+								<div class="left">
+									<h3>Contact Us</h3>
+									<p>We want each of our customers to be happy that's why 100% customer satisfaction is our guarantee or your money back.</p>
+									<p>Whether you need help in finding the right case for your device or want to know more about your order or shipping status, replacement and refund concerns, we're here to help! Don't hesitate to contact us through eBay and expect a response within 24 hours, excluding weekends and public holidays!</p>
+								</div>
+								<div class="clearer"></div>
+							</div>
 						</section>
 						<section id="content4" class="tab-content">
 							<div id="copyright-info">
                                 {{>copyright}}
 							</div>
 						</section>
-
 					</div>
 				</div>
-		</div>
+		</div> -->
 	</div>
 	<div class="wrapper">
 		<div id="footer">
-		<object id="object-footer" data="{{>template-constants}}object/footer.html"></object>
+			<a href="">
+				<div>
+					<img src="{{>template-constants}}img/customize-icon.png">
+				</div>
+				<div>
+					<p><span class="emphasize">customise!</span> click to create your own style</p>
+				</div>
+			</a>
 		</div>
 	</div>
 </div>
