@@ -1,6 +1,6 @@
 @import "includes/reset";
 @import "includes/jquery.mThumbnailScroller";
-@import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
+@import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,900,400italic,700italic);
 
 $main-color: #000000;
 $dark-color: #fff;
@@ -23,6 +23,10 @@ $active-border-color: #000000;
   height: 194px;
   width: 100%;
   margin: 0 auto 0 auto;
+}
+
+.titles {
+  font-family: "Source Sans Pro", sans-serif !important;
 }
 
 #contact-info {
