@@ -62,36 +62,31 @@ a:hover, a:active {
 p.note {
     margin-top: 5px;
     font-style: italic;
-    color: #265090;
+    color: #b4a6bd;
 }
 
 #product-images-container #title-area {
-    background: #265090;
+    background: #b4a6bd;
 }
 
 #content1 .left p span.emphasize {
-    color: #265090;
+    color: #b4a6bd;
 }
 
 .tab_container [id^="tab"]:checked + label {
-    box-shadow: inset 0 3px #265090 !important;
+    box-shadow: inset 0 3px #b4a6bd !important;
 
 }
 
 .tab_container [id^="tab"]:checked + label img {
-    background-color: #265090 !important;
+    background-color: #b4a6bd !important;
 }
 
 .banner-container:nth-child(1) img:hover, .banner-container:nth-child(2) img:hover, .banner-container:nth-child(3) img:hover {
-    outline: 1px solid #265090;
+    outline: 1px solid #b4a6bd;
 }
 
 /* css change color for lisences EOL */
-
-#top-banner-container, #brands, #visit-shop {
-    display: none;
-}
-
 span.long-desc {
     font-size: 10px;
 }
@@ -134,16 +129,16 @@ table {
     display: inline-block;
     float: right;
     vertical-align: middle;
-    margin-top: 95px;
+    margin-top: 45px;
     margin-right: 15px;
 }
 
 #customer-support-container #mobile-sup {
-    display:none;
+    display:none !important;
 }
 
 #customer-support-container #mobile-sup2 {
-    display:none;
+    display:none !important;
 }
 
 #top-banner-container {
@@ -188,12 +183,6 @@ table {
 #support-tab {
     width: 100%;
     height: 470px;
-}
-
-#visit-store-bar {
-    background: url("../img/bar-bg.png") repeat-x;
-    height: 44px;
-    position: relative;
 }
 
 /* End of Objects */
@@ -707,9 +696,6 @@ table {
         margin-bottom: 10px;
     }
 
-    #logo-container #desktop-logo {
-        width: 97% !important;
-    }
 }
 
 
@@ -1368,7 +1354,7 @@ table {
     }
 }
 
-@media only screen and (min-width: 320px) and (max-width: 660px) {
+@media only screen and (min-width: 56px) and (max-width: 660px) {
     #customer-support-container #mobile-sup {
         display: none !important;
     }
@@ -1763,11 +1749,11 @@ table {
     }
 
     #desktop-logo {
-        width: 450px;
+        width: 300px;
     }
 
     #customer-support-container {
-        margin-top: 55px;
+        margin-top: 35px;
     }
     #top-banner-container .banner {
         width: 100%;
@@ -2141,7 +2127,4 @@ table {
 ::i-block-chrome, #logo-container {
     float: left;
 }
-
-
-
 
