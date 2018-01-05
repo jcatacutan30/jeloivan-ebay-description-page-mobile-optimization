@@ -2,52 +2,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
 <meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro" rel="stylesheet">
-<link href="{{>template-url}}css/style.css" rel="stylesheet" type="text/css">
-<link href="{{>template-constants}}object/css/style_tab.css" rel="stylesheet">
-<link href="{{>template-constants}}object/css/component.css" media="screen, projection" rel="stylesheet" type="text/css">
+<link href="css/component-brands-new.css" media="screen, projection" rel="stylesheet" type="text/css">
+<link href="{{>template-url}}css/component-products-new.css" media="screen, projection" rel="stylesheet" type="text/css">
+<link href="{{>template-url}}css/style-new.css" rel="stylesheet" type="text/css">
+<link href="{{>template-url}}css/style_tab-new.css" rel="stylesheet">
 	<div class="wrapper">
 		<div id="header">
 				<div id="top-header">
-					<div id="logo-container">
-						<img id="desktop-logo" src="{{>template-constants}}img/ecell-logo-{{>country-code}}.png">
-						<img id="mobile-logo" src="{{>template-constants}}img/ecell-logo-{{>country-code}}.png">
+					<div id="logo-cont" class="desktop-display">
+						<img id="ecell-logo" src="{{>template-constants}}img/logo-ecell-{{>country-code}}.png">
+						<a class="h-hcd" href=""><img id="hcd-logo" src="{{>template-constants}}img/logo-hcd-{{>country-code}}.png"></a>
+						<img id="ecell-fb" src="{{>template-constants}}img/ecell-feedback-{{>country-code}}.png">
+						<a class="h-visit" href=""><img id="visit-shop" src="{{>template-constants}}img/visit-shop-{{>country-code}}.png"></a>
 					</div>
-				<div id="customer-support-container">
-					<!--<img id="desktop-sup" src="{{>template-constants}}img/customer-support-fr.png">
-					<a href="{{>template-constants}}img/customer-support-link-fr.png"><img id="mobile-sup" src="{{>template-constants}}img/customer-support-phone-fr.jpg"></a>
-					<a href="{{>template-constants}}img/customer-support-link-fr.png"><img id="mobile-sup2" src="{{>template-constants}}img/customer-support-icon.jpg"></a>
-					//-->
-						<div id="popup1" class="overlay1">
-							<div class="popup">
-								<img src="{{>template-constants}}img/customer-support-{{>country-code}}.png">
-								<a class="close" href="#">&times;</a>
-								<div class="clearer"></div>
-							</div>
+					<div id="logo-cont" class="mobile-display">
+						<div clsss="logo-top">
+							<img id="ecell-logo" src="{{>template-constants}}img/logo-ecell-{{>country-code}}.png">
+							<img id="hcd-logo" src="{{>template-constants}}img/logo-hcd-{{>country-code}}.png">
 						</div>
-						<div class="clearer"></div>
+						<div class="logo-bot">
+							<img id="ecell-fb" src="{{>template-constants}}img/ecell-feedback-{{>country-code}}.png">
+							<img id="visit-shop" src="{{>template-constants}}img/visit-shop-{{>country-code}}.png">
+						</div>
 					</div>
 					<div class="clearer"></div>
 				</div>
-				<div id="top-banner-container">
-                    <div class="banner-container">
-                        <a href="http://my.{{>country-domain}}/ws/eBayISAPI.dll?AcceptSavedSeller&rt=nc&ssPageName=STRK%3AMEFS%3AADDSTR&sellerid=e_cell&guest=1"><img class="banner" src="{{>template-url}}img/dealsbtn.png"></a>
-                    </div>
-                    <div class="banner-container">
-                        <a href="http://www.{{>country-domain}}/usr/e_cell"><img class="banner" src="{{>template-url}}img/followbtn.png"></a>
-                    </div>
-                    <div class="banner-container">
-                        <a href="http://stores.{{>country-domain}}/E-Cell-Global/Head-Case-Designs-Shop-/_i.html?_nkw=Create+Your+Own&submit=Search&_fsub=4723616010&_sid=103842470"><img class="banner" src="{{>template-url}}img/customizebtn.png"></a>
-                    </div>
-                    <div class="banner-container">
-                        <img  class="banner" src="{{>template-url}}img/sellpoint-1.png">
-                    </div>
-					<div class="clearer"></div>
-				</div>
-
+				<div class="brands-title titles">Nos Marques</div>
 				<div id="brands">
-					<img id="brands-label" src="{{>template-url}}img/b2b-bg.png">
-					<h1>Our Brands</h1>
-					<object id="brands-scroller" data="{{>template-constants}}object/brands.html"></object>
+					<object id="brands-scroller" data="{{>template-constants}}object/brands-new.html"></object>
 					<div class="clearer"></div>
 				</div>
 		<div id="main-banner-container">
@@ -67,7 +49,7 @@
 							<input id="tab6" type="radio" name="tabs1">
 								<div id="thumbnail-images-area">
 									<div id="design-thumbnail">
-										<div class="sprite-frsigns-text"></div>
+										<div class="sprite-designs-text"></div>
 										<label for="tab5">
 											<div class="thumbnail-container">
 												<img class="thumbnail" src="{{>product-image}}">
@@ -106,90 +88,57 @@
 				<div class="bottom-border"></div>
 		</div>
 	</div>
-		<div id="other-products-content">
-				<div id="other-products-area-container">
-			<div class="wrapper">
-					<div id="other-products-area">
-                        <object id="object-other-products" data="{{>template-constants}}object/checkout-other-cases-{{>country-code}}.html"></object>
-                        <div id="other-products-row1">
-                            <a href="http://stores.{{>country-domain}}/E-Cell-Global/?_nkw=Hard+Case"><img src="{{>template-constants}}img/product-types/prod-hc-{{>country-code}}.png"></a>
-                            <img class="other-cases-image" src="{{>template-constants}}img/product-types/prod-text-{{>country-code}}.png">
-                            <a href="http://stores.{{>country-domain}}/E-Cell-Global/?_nkw=Silicone+Case"><img src="{{>template-constants}}img/product-types/prod-tp-{{>country-code}}.png"></a>
-                        </div>
-				</div>
-			</div>
-                <div class="other-products-wrapper"
-                    <div id="other-products-row2">
-                        <object id="other-product-scroller" data="{{>template-constants}}object/other-products-{{>country-code}}.html"></object>
-                    </div>
-                </div>
-			</div>
-				</div>
-				<div class="bottom-border"></div>
-		</div>
 	<div class="wrapper">
-		<div id="content-tabs">
-				<div id="detail-text-area">
-					<div class="tab_container">
-						<input id="tab1" type="radio" name="tabs" checked>
-                        <label for="tab1"><img class="header-desc" src="{{>template-constants}}img/description-header-{{>country-code}}.png"><img class="header-icon" src="{{>template-constants}}img/description-icon.png"></label>
-
-                        <input id="tab2" type="radio" name="tabs">
-                        <label for="tab2"><img class="header-desc" src="{{>template-constants}}img/company-header-{{>country-code}}.png"><img class="header-icon" src="{{>template-constants}}img/company-icon.png"></label>
-
-                        <input id="tab3" type="radio" name="tabs">
-                        <label for="tab3"><img class="header-desc" src="{{>template-constants}}img/support-header-{{>country-code}}.png"><img class="header-icon" src="{{>template-constants}}img/support-icon.png"></label>
-
-                        <input id="tab4" type="radio" name="tabs">
-                        <label for="tab4"><img class="header-desc" src="{{>template-constants}}img/copyright-header-{{>country-code}}.png"><img class="header-icon" src="{{>template-constants}}img/copyright-icon.png"></label>
-
-						<section id="content1" class="tab-content">
-							<div id="description-info">
-                                <div class="left" vocab="http://schema.org/" typeof="Product">
-                                    <span property="description">
-							        {{>description}}
-                                    </span>
-                                </div>
-								<div class="divider-border"></div>
-								<div class="right">
-									<div class="desc-details">
-										<h3>Features</h3>
-										<ul>
-										{{>features}}
-										</ul>
-									</div>
-									<div class="divider-border"></div>
-									<div class="desc-details">
-										<h3>Supplied</h3>
-										{{>supplied}}
-									</div>
-									<div class="divider-border"></div>
-									<div class="desc-details">
-										<h3>Save</h3>
-										{{>free-shipping}}
-									</div>
-								</div>
-							</div>
-						</section>
-						<section id="content2" class="tab-content">
-							<object id="company-tab" data="{{>template-constants}}object/company-tab-{{>country-code}}.html"></object>
-						</section>
-						<section id="content3" class="tab-content">
-							<object id="support-tab" data="{{>template-constants}}object/support-tab-{{>country-code}}.html"></object>
-						</section>
-						<section id="content4" class="tab-content">
-							<div id="copyright-info">
-                                {{>copyright}}
-							</div>
-						</section>
-
+		<div id="other-products-content">
+			<h1 id="other-cases-h1" class="titles">v&Eacute;rifiez etui coque</h1>
+			<div id="other-products-area-container">
+				<div class="other-products-wrapper">
+					<div id="other-products-row2">
+						<object id="other-product-scroller" data="{{>template-constants}}object/other-products-new-{{>country-code}}.html"></object>
 					</div>
 				</div>
+			</div>
+		</div>
+	</div>
+	<div class="wrapper"><div class="desc-title titles">Description</div>
+		<div class="description-info">
+			<div class="left" vocab="http://schema.org/" typeof="Product">
+                <span class="desc-cont">
+					{{>description}}
+                </span>
+			</div>
+			<!-- <div class="divider-border"></div> -->
+			<div class="right">
+				<br clear="all">
+				<div class="desc-details"><h3>Carat&eacute;ristiques</h3>
+					{{>features}}
+				</div>
+				<!-- <div class="divider-border"></div> -->
+				<div class="desc-details"><h3>Fourni</h3>
+					{{>supplied}}
+				</div>
+				<!-- <div class="divider-border"></div> -->
+				<div class="desc-details"><h3>&Eacute;conomisez</h3>
+					{{>free-shipping}}
+				</div>
+			</div>
+			<br clear="all">
+		</div>
+
+		<div id="copyright-info">
+            {{>copyright}}
 		</div>
 	</div>
 	<div class="wrapper">
 		<div id="footer">
-		<object id="object-footer" data="{{>template-constants}}object/footer-{{>country-code}}.html"></object>
+			<a href="">
+				<div>
+					<img src="{{>template-constants}}img/customize-icon.png">
+				</div>
+				<div>
+					<p><span class="emphasize">personnalisez!</span> clic pour cr&Eacute;er votre propre style</p>
+				</div>
+			</a>
 		</div>
 	</div>
 </div>
