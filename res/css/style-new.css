@@ -1168,6 +1168,18 @@ table {
         width: 100%;
         margin: 0 auto;
     }
+    #footer-hcd {
+        width: 100%;
+        margin: 0 auto;
+    }
+    #footer-ecell {
+        width: 100%;
+        margin: 0 auto;
+    }
+    #footer-acc {
+        width: 100%;
+        margin: 0 auto;
+    }
 
 }
 
@@ -1278,6 +1290,15 @@ table {
 
 @media only screen and (min-width: 511px) and (max-width: 580px) {
     #footer > a > div > p {
+        font-size: 18px;
+    }
+    #footer-hcd > a > div > p {
+        font-size: 18px;
+    }
+    #footer-ecell > a > div > p {
+        font-size: 18px;
+    }
+    #footer-acc > a > div > p {
         font-size: 18px;
     }
 }
@@ -1593,6 +1614,18 @@ table {
     }
 
     #footer {
+        width: 100%;
+        margin: 0 auto 15px;
+    }
+    #footer-hcd {
+        width: 100%;
+        margin: 0 auto 15px;
+    }
+    #footer-ecell {
+        width: 100%;
+        margin: 0 auto 15px;
+    }
+    #footer-acc {
         width: 100%;
         margin: 0 auto 15px;
     }
@@ -1992,6 +2025,15 @@ table {
     #footer {
         width:100%;
     }
+    #footer-hcd {
+        width:100%;
+    }
+    #footer-ecell {
+        width:100%;
+    }
+    #footer-acc {
+        width:100%;
+    }
 
     #content1 .left {
         min-height: 0px;
@@ -2316,6 +2358,15 @@ table {
     }
 
     #footer {
+        width:100%;
+    }
+    #footer-hcd {
+        width:100%;
+    }
+    #footer-ecell {
+        width:100%;
+    }
+    #footer-acc {
         width:100%;
     }
 
