@@ -179,8 +179,7 @@ table {
 }
 
 #logo-cont {
-    /*text-align: center;*/
-    text-align: left; /*xmas*/
+    text-align: center;
 }
 
 #logo-cont > img {
