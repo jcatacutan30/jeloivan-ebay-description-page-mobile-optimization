@@ -4,8 +4,8 @@
     "STORE_CODE": "ecell",
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
-    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/MHON",
-    "TEMPLATE_CODE": "MHON",
+    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/MHON-CCASE",
+    "TEMPLATE_CODE": "MHON-CCASE",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
 
