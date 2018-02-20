@@ -62,11 +62,11 @@ a:hover, a:active {
 p.note {
     margin-top: 5px;
     font-style: italic;
-    color: #b4a6bd;
+    color: #005db7;
 }
 
 #product-images-container #title-area {
-    background: #b4a6bd;
+    background: #005db7;
 }
 
 #content1 .left p span.emphasize {

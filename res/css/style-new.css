@@ -79,11 +79,11 @@ a:hover, a:active {
 p.note {
     margin-top: 5px;
     font-style: italic;
-    color: #ae9962;
+    color: #005db7;
 }
 
 #product-images-container #title-area {
-    background: #ae9962;
+    background: #005db7;
 }
 
 #content1 .left p span.emphasize {
@@ -578,7 +578,7 @@ table {
     padding: 5px 5px 0;
     margin: 60px 0 40px 0;
     clear: both;
-    background: #ae9962;
+    background: #005db7;
 }
 #footer > a > div {
     display: inline-block;
