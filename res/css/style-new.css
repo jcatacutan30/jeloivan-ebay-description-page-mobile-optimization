@@ -82,8 +82,9 @@ p.note {
     color: #f03d44;
 }
 
+/**************************************TITLE AREA********************************************************************************/
 #product-images-container #title-area {
-    background: #f03d44;
+    background: #0f1339;
 }
 
 #content1 .left p span.emphasize {
@@ -567,6 +568,8 @@ table {
     line-height: 22px;
     margin-bottom: 33px;
 }
+
+/**********************************************BACK GROUND FOOTER******************************************************/
 #footer {
     width: 1043px;
     text-align: center;
@@ -578,7 +581,7 @@ table {
     padding: 5px 5px 0;
     margin: 60px 0 40px 0;
     clear: both;
-    background: #f03d44;
+    background: #0f1339;
 }
 #footer > a > div {
     display: inline-block;
@@ -596,9 +599,11 @@ table {
     text-transform: uppercase;
     color: #fff;
 }
+
+/********************************************************CUSTOMISE******************************************************/
 #footer > a > div > p > span.emphasize {
     font-weight: 900;
-    color: #000000;
+    color: #2eabad;
 }
 
 #object-footer {
