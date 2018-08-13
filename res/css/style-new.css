@@ -84,7 +84,7 @@ p.note {
 
 /*************************************************************/
 #product-images-container #title-area {
-    background: #0c1d2d;
+    background: #000000;
 }
 
 #content1 .left p span.emphasize {
@@ -581,7 +581,7 @@ table {
     padding: 5px 5px 0;
     margin: 60px 0 40px 0;
     clear: both;
-    background: #0c1d2d;
+    background: #000000;
 }
 #footer > a > div {
     display: inline-block;
@@ -604,7 +604,7 @@ table {
 
 #footer > a > div > p > span.emphasize {
     font-weight: 900;
-    color: #ffffff;
+    color: #ea8503;
 }
 
 #object-footer {
