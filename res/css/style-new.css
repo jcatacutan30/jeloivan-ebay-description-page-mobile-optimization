@@ -84,7 +84,7 @@ p.note {
 
 /*************************************************************/
 #product-images-container #title-area {
-    background: #e51837;
+    background: #ac0d24;
 }
 
 #content1 .left p span.emphasize {
@@ -597,14 +597,14 @@ table {
     font-size: 23px;
     font-weight: 700;
     text-transform: uppercase;
-    color: #fff;
+    color: #ffffff;
 }
 
 /*************************************************************/
 
 #footer > a > div > p > span.emphasize {
     font-weight: 900;
-    color: #ffffff;
+    color: #e51837;
 }
 
 #object-footer {
