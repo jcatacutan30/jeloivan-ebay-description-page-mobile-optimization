@@ -81,7 +81,7 @@ p.note {
     font-style: italic;
     color: #152b73;
 }
-
+/*************************************************************/
 #product-images-container #title-area {
     background: #010101;
 }
@@ -567,6 +567,7 @@ table {
     line-height: 22px;
     margin-bottom: 33px;
 }
+/*************************************************************/
 #footer {
     width: 1043px;
     text-align: center;
@@ -596,6 +597,7 @@ table {
     text-transform: uppercase;
     color: #fff;
 }
+/*************************************************************/
 #footer > a > div > p > span.emphasize {
     font-weight: 900;
     color: #d7dc5c;
