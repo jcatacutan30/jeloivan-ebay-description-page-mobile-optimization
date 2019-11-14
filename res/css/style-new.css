@@ -604,7 +604,7 @@ table {
 
 #footer > a > div > p > span.emphasize {
     font-weight: 900;
-    color: #c7332d;
+    color: #f792bc;
 }
 
 #object-footer {
@@ -2347,4 +2347,6 @@ table {
 ::i-block-chrome, #logo-container {
     float: left;
 }
-
+.description-info .desc-cont span[property="description"] {
+    display: block !important;
+}
