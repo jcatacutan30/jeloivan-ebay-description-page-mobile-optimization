@@ -156,7 +156,7 @@ label .fa {
   .tab_container {
     width: 100%;
   }
-  
+
 }
 
 /*Content Animation*/
@@ -165,7 +165,7 @@ label .fa {
   	transform: scale(0.9);
   	opacity: 0;
   }
-  
+
   100% {
   	transform: scale(1);
   	opacity: 1;
@@ -177,9 +177,15 @@ label .fa {
 }
 
 
-::i-block-chrome, #content5, 
+::i-block-chrome, #content5,
 ::i-block-chrome, #content6 {
 	width: 670px;
 	float: none;
 	margin-left: 11px;
+}
+
+
+
+.description-info .desc-cont span[property="description"] {
+	display: block !important;
 }
