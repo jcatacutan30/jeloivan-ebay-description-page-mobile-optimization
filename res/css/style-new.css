@@ -81,13 +81,13 @@ p.note {
     font-style: italic;
 
 	/* -- CHANGE-THIS -- */
-    color: #006c5c;
+    color: #000000;
 }
 
 #product-images-container #title-area {
 
 	/* -- CHANGE-THIS -- */
-    background: #006c5c;
+    background: #000000;
 }
 
 #content1 .left p span.emphasize {
@@ -583,7 +583,7 @@ table {
     margin: 60px 0 40px 0;
     clear: both;
 	/* -- CHANGE-THIS -- */
-    background: #006c5c;
+    background: #000000;
 }
 #footer > a > div {
     display: inline-block;
@@ -605,7 +605,7 @@ table {
 #footer > a > div > p > span.emphasize {
     font-weight: 900;
 	/* -- CHANGE-THIS -- */
-    color: #fbaa01;
+    color: #eb1d0e;
 }
 
 #object-footer {
