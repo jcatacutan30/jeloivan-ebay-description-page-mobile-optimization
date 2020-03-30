@@ -4,8 +4,8 @@
     "STORE_CODE": "ecell",
 
     "CONSTANTS_PATH": "http://www.elcellonline.com/ebaytemplates/_constants/",
-    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/BBAD",
-    "TEMPLATE_CODE": "BBAD",
+    "TEMPLATES_PATH": "http://www.elcellonline.com/ebaytemplates/COBR",
+    "TEMPLATE_CODE": "COBR",
 
     "STORE_URL": "stores.ebay.co.uk/E-Cell-Global/",
 
