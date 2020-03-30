@@ -79,11 +79,11 @@ a:hover, a:active {
 p.note {
     margin-top: 5px;
     font-style: italic;
-    color: #080717;
+    color: #192011;
 }
 
 #product-images-container #title-area {
-    background: #080717;
+    background: #192011;
 }
 
 #content1 .left p span.emphasize {
@@ -578,7 +578,7 @@ table {
     padding: 5px 5px 0;
     margin: 60px 0 40px 0;
     clear: both;
-    background: #080717;
+    background: #192011;
 }
 #footer > a > div {
     display: inline-block;
@@ -598,7 +598,7 @@ table {
 }
 #footer > a > div > p > span.emphasize {
     font-weight: 900;
-    color: #ff5c17;
+    color: #aae33c;
 }
 
 #object-footer {
@@ -2341,4 +2341,3 @@ table {
 ::i-block-chrome, #logo-container {
     float: left;
 }
-
